@@ -1,94 +1,225 @@
-# Graph-Based MOOC Course Recommendation System
+# 🎓 Graph-Based MOOC Course Recommendation System
 
-A complete recommendation system that suggests MOOC courses (Coursera, Udemy, etc.) based on a user's job description. It uses **Neo4j** for graph data storage and **Sentence Transformers** (NLP) for skill extraction and matching.
+> A graph-based recommendation system that analyzes job descriptions, extracts required skills using **Sentence Transformers**, and recommends relevant **MOOC courses** using **Neo4j Graph Database**. The system generates personalized learning paths by matching user skills with courses from multiple online learning platforms.
 
-## Architecture
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Neo4j](https://img.shields.io/badge/Neo4j-5.x-green)
+![FastAPI](https://img.shields.io/badge/FastAPI-Framework-teal)
+![Sentence Transformers](https://img.shields.io/badge/NLP-SentenceTransformers-orange)
+![License](https://img.shields.io/badge/License-Educational-red)
 
-1.  **Input**: User provides a Job Description and constraints (max cost, etc.).
-2.  **Skill Extraction**: System checks the Job Description against the `Skill` nodes in Neo4j using Sentence Transformers (Semantic Search).
-3.  **Graph Query**: Candidates are found using `(Course)-[:COVERS]->(Skill)` relationships.
-4.  **Ranking**: Hybrid scoring based on Skill Match, Course Rating, Reviews (Popularity), and Cost.
-5.  **Output**: Ranked lists of Free and Paid courses.
+---
 
-### Graph Schema
+## ✨ Features
 
-- **Nodes**: `Course`, `Skill`, `Provider`, `User`
-- **Relationships**:
-  - `(Course)-[:COVERS]->(Skill)`
-  - `(Course)-[:PROVIDED_BY]->(Provider)`
-  - `(User)-[:REVIEWED {rating, ts}]->(Course)`
+- 🔍 Extracts technical skills from job descriptions using Sentence Transformers.
+- 🎓 Recommends relevant MOOC courses based on extracted skills.
+- 🕸️ Uses Neo4j Graph Database for relationship-based recommendations.
+- 📊 Ranks courses using skill match, ratings, reviews, and course cost.
+- 💰 Provides separate recommendations for Free and Paid courses.
+- ⚡ Exposes recommendation services through FastAPI REST APIs.
+- 🔒 Uses environment variables for secure database configuration.
 
-## Prerequisites
+---
 
-- Python 3.8+
-- Neo4j Database (Desktop or Aura)
-- git (optional)
+## 🛠️ Tech Stack
 
-## Setup and Installation
+- **Programming Language:** Python
+- **Database:** Neo4j Graph Database
+- **Backend:** FastAPI
+- **NLP:** Sentence Transformers
+- **Frontend:** HTML, CSS, JavaScript
+- **Query Language:** Cypher
+- **Version Control:** Git & GitHub
 
-1.  **Install Python Dependencies**:
-    ```bash
-    pip install -r requirements.txt
-    ```
+---
 
-2.  **Environment Setup**:
-    - Rename `.env.template` to `.env`.
-    - Edit `.env` and add your Neo4j credentials:
-      ```
-      NEO4J_URI=bolt://localhost:7687
-      NEO4J_USER=neo4j
-      NEO4J_PASSWORD=your_secure_password
-      ```
+## 🏗️ Architecture
 
-## Running the System
+```mermaid
+graph TD
+    A[Job Description] --> B[Sentence Transformers]
+    B --> C[Skill Extraction]
+    C --> D[Neo4j Graph Database]
+    D --> E[Recommendation Engine]
+    E --> F[Ranked MOOC Courses]
+```
 
-### Step 1: Generate Synthetic Data
-Generate `courses.csv`, `skills.csv`, etc.
+---
+
+## 📂 Project Structure
+
+```text
+mooc-course-recommendation-system/
+│
+├── api.py                    # FastAPI application
+├── recommender.py            # Recommendation engine
+├── loader.py                 # Loads data into Neo4j
+├── generate_data.py          # Generates synthetic datasets
+├── run_sample.py             # Sample recommendation script
+│
+├── constraints.cypher        # Neo4j constraints
+├── import_script.cypher      # Neo4j import queries
+│
+├── courses.csv               # Course dataset
+├── skills.csv                # Skills dataset
+├── providers.csv             # MOOC providers
+├── reviews.csv               # Course reviews
+├── course_skills.csv         # Course-Skill mappings
+│
+├── index.html                # Frontend UI
+├── style.css                 # Stylesheet
+├── app.js                    # Frontend logic
+│
+├── requirements.txt          # Python dependencies
+├── .env.template             # Environment variables template
+├── .gitignore                # Git ignore rules
+└── README.md                 # Project documentation
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/apmaala/mooc-course-recommendation-system.git
+cd mooc-course-recommendation-system
+```
+
+### 2. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Configure Environment Variables
+
+Rename `.env.template` to `.env` and update your Neo4j credentials.
+
+```env
+NEO4J_URI=bolt://localhost:7687
+NEO4J_USER=neo4j
+NEO4J_PASSWORD=your_password
+```
+
+---
+
+## ▶️ Running the Project
+
+### Generate Synthetic Dataset
+
 ```bash
 python generate_data.py
 ```
 
-### Step 2: Load Data into Neo4j
-Ensure your Neo4j database is running. Then run the loader script.
+### Load Data into Neo4j
+
 ```bash
 python loader.py
 ```
-*Note: This script creates constraints/indexes and loads the CSV data directly into the database.*
 
-### Step 3: Run Sample Script
-Test the logic with a sample job description.
+### Run Sample Recommendation
+
 ```bash
 python run_sample.py
 ```
 
-### Step 4: Run the API
-Start the FastAPI server.
+### Start the FastAPI Server
+
 ```bash
 python api.py
 ```
-Access the API docs at: `http://localhost:8000/docs`.
 
-## API Usage
+Open the API documentation in your browser:
 
-**Endpoint**: `POST /recommend`
+```text
+http://localhost:8000/docs
+```
 
-**Payload**:
+---
+
+## 📡 API Example
+
+### Endpoint
+
+```http
+POST /recommend
+```
+
+### Request Body
+
 ```json
 {
-  "job_description": "Looking for a Data Scientist with Python and SQL skills.",
+  "job_description": "Looking for a Python Developer with SQL and Machine Learning skills.",
   "max_paid_cost": 50,
   "k_free": 5,
   "k_paid": 5
 }
 ```
 
-## Logic Explanation
+### Sample Response
 
-The recommendation score is calculated as:
-$$ Score = \alpha \cdot \text{SkillMatch} + \beta \cdot \text{RatingScore} + 0.1 \cdot \text{Popularity} - \gamma \cdot \text{CostPenalty} $$
+```json
+{
+  "free_courses": [
+    {
+      "course": "Python for Everybody",
+      "provider": "Coursera",
+      "rating": 4.8
+    }
+  ],
+  "paid_courses": [
+    {
+      "course": "Machine Learning A-Z",
+      "provider": "Udemy",
+      "rating": 4.7,
+      "price": 39.99
+    }
+  ]
+}
+```
 
-- **SkillMatch**: Proportion of extracted skills covered by the course.
-- **RatingScore**: Normalized average rating.
-- **CostPenalty**: Higher penalty for expensive courses (relative to `max_paid_cost`).
+---
 
-A semantic search (Sentence-BERT) is used to map the input text to the standardized Skills graph.
+## 📸 Screenshots
+
+> Add screenshots after running the project.
+
+```text
+screenshots/
+├── homepage.png
+├── swagger-api.png
+├── recommendation-output.png
+├── neo4j-browser.png
+```
+
+---
+
+## 🔮 Future Enhancements
+
+- 🤖 AI-powered personalized learning paths.
+- 📄 Resume analysis for automatic skill extraction.
+- 🌐 Support for additional MOOC platforms.
+- 📈 Learning progress tracking and analytics.
+- 🔐 User authentication and personalized dashboards.
+- ☁️ Cloud deployment using Docker and AWS.
+
+---
+
+## 👨‍💻 Author
+
+**Malashree A P**
+
+MCA Graduate | Aspiring Software Engineer
+
+- GitHub: https://github.com/apmaala
+
+---
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
+
+You are free to use, modify, and extend this project for academic and personal learning.
