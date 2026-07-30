@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+.left {
+    width: 50%;
+}
+
+.left h1 {
+    font-size: 40px;
+}
+
+.left span {
+    color: purple;
+}
+
+.left p {
+    font-size: 18px;
+    color: gray;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: purple;
+    color: white;
+    border: none;
+    margin-right: 10px;
+}
+
+.btn2 {
+    padding: 10px 20px;
+    background: #444;
+    color: white;
+    border: none;
+}
+
+.right img {
+    width: 400px;
+}

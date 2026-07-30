@@ -1,0 +1,551 @@
+courseId,title,provider,is_free,cost,url,description,avg_rating,num_reviews
+c_1000,TensorFlow Bootcamp Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1000,Learn TensorFlow in this Bootcamp course. Master the fundamentals of Machine Learning.,3.88,704
+c_1001,Digital Marketing Intermediate Course on edX,edX,True,0.0,https://edx.com/course/c_1001,Learn Digital Marketing in this Intermediate course. Master the fundamentals of Marketing.,4.33,2643
+c_1002,NumPy Mastery Course on edX,edX,False,117.68,https://edx.com/course/c_1002,Learn NumPy in this Mastery course. Master the fundamentals of Data Science.,4.29,830
+c_1003,Figma Advanced Course on Udemy,Udemy,False,48.61,https://udemy.com/course/c_1003,Learn Figma in this Advanced course. Master the fundamentals of Design.,4.04,2297
+c_1004,Strategy Mastery Course on edX,edX,False,161.82,https://edx.com/course/c_1004,Learn Strategy in this Mastery course. Master the fundamentals of Business.,4.91,1577
+c_1005,Copywriting Intermediate Course on FutureLearn,FutureLearn,False,159.06,https://futurelearn.com/course/c_1005,Learn Copywriting in this Intermediate course. Master the fundamentals of Marketing.,4.79,593
+c_1006,DevOps Beginner Course on FutureLearn,FutureLearn,False,92.88,https://futurelearn.com/course/c_1006,Learn DevOps in this Beginner course. Master the fundamentals of Cloud Computing.,3.93,2221
+c_1007,CSS Mastery Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1007,Learn CSS in this Mastery course. Master the fundamentals of Web Development.,4.7,3350
+c_1008,Statistics Mastery Course on Coursera,Coursera,False,11.55,https://coursera.com/course/c_1008,Learn Statistics in this Mastery course. Master the fundamentals of Data Science.,3.69,1441
+c_1009,SQL Beginner Course on Udemy,Udemy,False,194.75,https://udemy.com/course/c_1009,Learn SQL in this Beginner course. Master the fundamentals of Data Science.,3.58,63
+c_1010,Statistics Intermediate Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1010,Learn Statistics in this Intermediate course. Master the fundamentals of Data Science.,4.46,710
+c_1011,Firewalls Intermediate Course on edX,edX,False,172.93,https://edx.com/course/c_1011,Learn Firewalls in this Intermediate course. Master the fundamentals of Cybersecurity.,3.58,763
+c_1012,UI/UX Bootcamp Course on Udemy,Udemy,False,136.66,https://udemy.com/course/c_1012,Learn UI/UX in this Bootcamp course. Master the fundamentals of Design.,3.9,1551
+c_1013,SQL Advanced Course on edX,edX,False,195.78,https://edx.com/course/c_1013,Learn SQL in this Advanced course. Master the fundamentals of Data Science.,4.82,4550
+c_1014,Prototyping Bootcamp Course on FutureLearn,FutureLearn,False,94.89,https://futurelearn.com/course/c_1014,Learn Prototyping in this Bootcamp course. Master the fundamentals of Design.,3.75,2789
+c_1015,Strategy Advanced Course on FutureLearn,FutureLearn,False,21.55,https://futurelearn.com/course/c_1015,Learn Strategy in this Advanced course. Master the fundamentals of Business.,4.77,2049
+c_1016,Microservices Bootcamp Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1016,Learn Microservices in this Bootcamp course. Master the fundamentals of Cloud Computing.,3.65,1863
+c_1017,Google Analytics Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1017,Learn Google Analytics in this Intermediate course. Master the fundamentals of Marketing.,3.91,3133
+c_1018,Linux Mastery Course on FutureLearn,FutureLearn,False,41.71,https://futurelearn.com/course/c_1018,Learn Linux in this Mastery course. Master the fundamentals of Cybersecurity.,4.53,3259
+c_1019,Vue.js Intermediate Course on FutureLearn,FutureLearn,False,68.76,https://futurelearn.com/course/c_1019,Learn Vue.js in this Intermediate course. Master the fundamentals of Web Development.,4.13,4999
+c_1020,Python Bootcamp Course on Coursera,Coursera,False,126.13,https://coursera.com/course/c_1020,Learn Python in this Bootcamp course. Master the fundamentals of Machine Learning.,3.98,304
+c_1021,Illustrator Intermediate Course on FutureLearn,FutureLearn,False,42.22,https://futurelearn.com/course/c_1021,Learn Illustrator in this Intermediate course. Master the fundamentals of Design.,4.81,4958
+c_1022,Artificial Intelligence Beginner Course on Udemy,Udemy,False,130.06,https://udemy.com/course/c_1022,Learn Artificial Intelligence in this Beginner course. Master the fundamentals of Machine Learning.,4.09,3055
+c_1023,Digital Marketing Bootcamp Course on Coursera,Coursera,False,178.95,https://coursera.com/course/c_1023,Learn Digital Marketing in this Bootcamp course. Master the fundamentals of Marketing.,4.01,275
+c_1024,Content Marketing Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1024,Learn Content Marketing in this Intermediate course. Master the fundamentals of Marketing.,4.25,232
+c_1025,Entrepreneurship Beginner Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1025,Learn Entrepreneurship in this Beginner course. Master the fundamentals of Business.,3.99,3892
+c_1026,SEO Intermediate Course on edX,edX,False,94.36,https://edx.com/course/c_1026,Learn SEO in this Intermediate course. Master the fundamentals of Marketing.,4.12,2256
+c_1027,Digital Marketing Advanced Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1027,Learn Digital Marketing in this Advanced course. Master the fundamentals of Marketing.,3.7,1328
+c_1028,Django Bootcamp Course on FutureLearn,FutureLearn,False,136.71,https://futurelearn.com/course/c_1028,Learn Django in this Bootcamp course. Master the fundamentals of Web Development.,4.4,1541
+c_1029,Python Bootcamp Course on edX,edX,True,0.0,https://edx.com/course/c_1029,Learn Python in this Bootcamp course. Master the fundamentals of Machine Learning.,4.89,4644
+c_1030,Reinforcement Learning Advanced Course on Udemy,Udemy,False,141.39,https://udemy.com/course/c_1030,Learn Reinforcement Learning in this Advanced course. Master the fundamentals of Machine Learning.,4.56,3122
+c_1031,Communication Beginner Course on Coursera,Coursera,False,178.29,https://coursera.com/course/c_1031,Learn Communication in this Beginner course. Master the fundamentals of Business.,4.41,4231
+c_1032,Firewalls Mastery Course on FutureLearn,FutureLearn,False,143.95,https://futurelearn.com/course/c_1032,Learn Firewalls in this Mastery course. Master the fundamentals of Cybersecurity.,4.73,2591
+c_1033,Leadership Advanced Course on Udemy,Udemy,False,57.82,https://udemy.com/course/c_1033,Learn Leadership in this Advanced course. Master the fundamentals of Business.,3.86,2043
+c_1034,Firewalls Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1034,Learn Firewalls in this Intermediate course. Master the fundamentals of Cybersecurity.,3.98,3059
+c_1035,Cryptography Beginner Course on FutureLearn,FutureLearn,False,17.07,https://futurelearn.com/course/c_1035,Learn Cryptography in this Beginner course. Master the fundamentals of Cybersecurity.,4.38,218
+c_1036,Figma Mastery Course on edX,edX,False,82.06,https://edx.com/course/c_1036,Learn Figma in this Mastery course. Master the fundamentals of Design.,4.78,4408
+c_1037,Illustrator Bootcamp Course on Coursera,Coursera,False,126.19,https://coursera.com/course/c_1037,Learn Illustrator in this Bootcamp course. Master the fundamentals of Design.,4.55,3743
+c_1038,Cyber Defense Beginner Course on FutureLearn,FutureLearn,False,43.81,https://futurelearn.com/course/c_1038,Learn Cyber Defense in this Beginner course. Master the fundamentals of Cybersecurity.,4.16,3729
+c_1039,Management Beginner Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1039,Learn Management in this Beginner course. Master the fundamentals of Business.,3.83,2924
+c_1040,Azure Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1040,Learn Azure in this Beginner course. Master the fundamentals of Cloud Computing.,4.39,302
+c_1041,PyTorch Advanced Course on Coursera,Coursera,False,57.56,https://coursera.com/course/c_1041,Learn PyTorch in this Advanced course. Master the fundamentals of Machine Learning.,3.53,3116
+c_1042,Linux Beginner Course on Coursera,Coursera,False,138.36,https://coursera.com/course/c_1042,Learn Linux in this Beginner course. Master the fundamentals of Cybersecurity.,4.23,1196
+c_1043,Illustrator Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1043,Learn Illustrator in this Intermediate course. Master the fundamentals of Design.,4.89,2544
+c_1044,Management Bootcamp Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1044,Learn Management in this Bootcamp course. Master the fundamentals of Business.,3.78,448
+c_1045,Data Visualization Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1045,Learn Data Visualization in this Advanced course. Master the fundamentals of Data Science.,4.61,3176
+c_1046,Artificial Intelligence Mastery Course on Udemy,Udemy,False,100.04,https://udemy.com/course/c_1046,Learn Artificial Intelligence in this Mastery course. Master the fundamentals of Machine Learning.,4.29,4939
+c_1047,Ethical Hacking Bootcamp Course on Udemy,Udemy,False,125.07,https://udemy.com/course/c_1047,Learn Ethical Hacking in this Bootcamp course. Master the fundamentals of Cybersecurity.,4.38,3904
+c_1048,Data Mining Bootcamp Course on Coursera,Coursera,False,124.71,https://coursera.com/course/c_1048,Learn Data Mining in this Bootcamp course. Master the fundamentals of Data Science.,3.53,1202
+c_1049,Network Security Mastery Course on edX,edX,False,48.52,https://edx.com/course/c_1049,Learn Network Security in this Mastery course. Master the fundamentals of Cybersecurity.,4.2,1927
+c_1050,Communication Advanced Course on Coursera,Coursera,False,73.39,https://coursera.com/course/c_1050,Learn Communication in this Advanced course. Master the fundamentals of Business.,4.77,2474
+c_1051,Project Management Advanced Course on Udemy,Udemy,False,131.29,https://udemy.com/course/c_1051,Learn Project Management in this Advanced course. Master the fundamentals of Business.,4.22,10
+c_1052,PyTorch Mastery Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1052,Learn PyTorch in this Mastery course. Master the fundamentals of Machine Learning.,4.26,1510
+c_1053,Figma Advanced Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1053,Learn Figma in this Advanced course. Master the fundamentals of Design.,4.75,1561
+c_1054,Copywriting Mastery Course on Coursera,Coursera,False,160.09,https://coursera.com/course/c_1054,Learn Copywriting in this Mastery course. Master the fundamentals of Marketing.,3.98,4962
+c_1055,Strategy Advanced Course on FutureLearn,FutureLearn,False,68.1,https://futurelearn.com/course/c_1055,Learn Strategy in this Advanced course. Master the fundamentals of Business.,4.69,3886
+c_1056,Graphic Design Bootcamp Course on FutureLearn,FutureLearn,False,129.46,https://futurelearn.com/course/c_1056,Learn Graphic Design in this Bootcamp course. Master the fundamentals of Design.,4.22,1103
+c_1057,NLP Intermediate Course on edX,edX,False,57.24,https://edx.com/course/c_1057,Learn NLP in this Intermediate course. Master the fundamentals of Machine Learning.,3.61,2347
+c_1058,NumPy Intermediate Course on FutureLearn,FutureLearn,False,59.44,https://futurelearn.com/course/c_1058,Learn NumPy in this Intermediate course. Master the fundamentals of Data Science.,4.67,3816
+c_1059,Digital Marketing Advanced Course on edX,edX,False,171.75,https://edx.com/course/c_1059,Learn Digital Marketing in this Advanced course. Master the fundamentals of Marketing.,3.96,2906
+c_1060,Entrepreneurship Bootcamp Course on edX,edX,False,14.63,https://edx.com/course/c_1060,Learn Entrepreneurship in this Bootcamp course. Master the fundamentals of Business.,4.64,3578
+c_1061,Google Cloud Mastery Course on Coursera,Coursera,False,123.18,https://coursera.com/course/c_1061,Learn Google Cloud in this Mastery course. Master the fundamentals of Cloud Computing.,4.2,1225
+c_1062,Copywriting Advanced Course on FutureLearn,FutureLearn,False,168.13,https://futurelearn.com/course/c_1062,Learn Copywriting in this Advanced course. Master the fundamentals of Marketing.,3.74,3502
+c_1063,Entrepreneurship Beginner Course on Coursera,Coursera,False,137.61,https://coursera.com/course/c_1063,Learn Entrepreneurship in this Beginner course. Master the fundamentals of Business.,3.51,4995
+c_1064,Social Media Bootcamp Course on Udemy,Udemy,False,118.68,https://udemy.com/course/c_1064,Learn Social Media in this Bootcamp course. Master the fundamentals of Marketing.,4.6,2186
+c_1065,Graphic Design Beginner Course on edX,edX,False,156.04,https://edx.com/course/c_1065,Learn Graphic Design in this Beginner course. Master the fundamentals of Design.,3.82,4828
+c_1066,PyTorch Advanced Course on edX,edX,False,116.85,https://edx.com/course/c_1066,Learn PyTorch in this Advanced course. Master the fundamentals of Machine Learning.,4.56,3110
+c_1067,Firewalls Advanced Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1067,Learn Firewalls in this Advanced course. Master the fundamentals of Cybersecurity.,3.64,4387
+c_1068,Photoshop Beginner Course on Udemy,Udemy,False,181.52,https://udemy.com/course/c_1068,Learn Photoshop in this Beginner course. Master the fundamentals of Design.,4.23,1891
+c_1069,Terraform Beginner Course on FutureLearn,FutureLearn,False,110.12,https://futurelearn.com/course/c_1069,Learn Terraform in this Beginner course. Master the fundamentals of Cloud Computing.,4.17,2220
+c_1070,SEO Bootcamp Course on edX,edX,False,187.59,https://edx.com/course/c_1070,Learn SEO in this Bootcamp course. Master the fundamentals of Marketing.,4.94,2259
+c_1071,Cryptography Beginner Course on edX,edX,False,24.34,https://edx.com/course/c_1071,Learn Cryptography in this Beginner course. Master the fundamentals of Cybersecurity.,4.9,1245
+c_1072,DevOps Beginner Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1072,Learn DevOps in this Beginner course. Master the fundamentals of Cloud Computing.,4.16,4684
+c_1073,Photoshop Bootcamp Course on edX,edX,False,96.13,https://edx.com/course/c_1073,Learn Photoshop in this Bootcamp course. Master the fundamentals of Design.,4.44,3771
+c_1074,NumPy Bootcamp Course on edX,edX,False,135.49,https://edx.com/course/c_1074,Learn NumPy in this Bootcamp course. Master the fundamentals of Data Science.,3.75,1976
+c_1075,Reinforcement Learning Advanced Course on Udemy,Udemy,False,27.89,https://udemy.com/course/c_1075,Learn Reinforcement Learning in this Advanced course. Master the fundamentals of Machine Learning.,4.05,3128
+c_1076,Terraform Beginner Course on Coursera,Coursera,False,26.48,https://coursera.com/course/c_1076,Learn Terraform in this Beginner course. Master the fundamentals of Cloud Computing.,4.77,779
+c_1077,Adobe XD Mastery Course on Udemy,Udemy,False,153.07,https://udemy.com/course/c_1077,Learn Adobe XD in this Mastery course. Master the fundamentals of Design.,4.31,1448
+c_1078,Google Analytics Bootcamp Course on edX,edX,False,23.79,https://edx.com/course/c_1078,Learn Google Analytics in this Bootcamp course. Master the fundamentals of Marketing.,3.8,1928
+c_1079,Leadership Bootcamp Course on Coursera,Coursera,False,34.13,https://coursera.com/course/c_1079,Learn Leadership in this Bootcamp course. Master the fundamentals of Business.,4.53,1643
+c_1080,Branding Intermediate Course on edX,edX,False,116.87,https://edx.com/course/c_1080,Learn Branding in this Intermediate course. Master the fundamentals of Marketing.,4.0,1243
+c_1081,TensorFlow Bootcamp Course on FutureLearn,FutureLearn,False,68.86,https://futurelearn.com/course/c_1081,Learn TensorFlow in this Bootcamp course. Master the fundamentals of Machine Learning.,4.68,668
+c_1082,Branding Advanced Course on FutureLearn,FutureLearn,False,150.4,https://futurelearn.com/course/c_1082,Learn Branding in this Advanced course. Master the fundamentals of Marketing.,4.12,1724
+c_1083,Copywriting Bootcamp Course on Udemy,Udemy,False,84.61,https://udemy.com/course/c_1083,Learn Copywriting in this Bootcamp course. Master the fundamentals of Marketing.,3.87,3346
+c_1084,Branding Intermediate Course on FutureLearn,FutureLearn,False,152.52,https://futurelearn.com/course/c_1084,Learn Branding in this Intermediate course. Master the fundamentals of Marketing.,4.12,813
+c_1085,Prototyping Mastery Course on Udemy,Udemy,False,168.26,https://udemy.com/course/c_1085,Learn Prototyping in this Mastery course. Master the fundamentals of Design.,4.38,4831
+c_1086,Photoshop Mastery Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1086,Learn Photoshop in this Mastery course. Master the fundamentals of Design.,3.62,2618
+c_1087,Docker Intermediate Course on edX,edX,False,21.64,https://edx.com/course/c_1087,Learn Docker in this Intermediate course. Master the fundamentals of Cloud Computing.,4.11,4203
+c_1088,Finance Advanced Course on Udemy,Udemy,False,154.3,https://udemy.com/course/c_1088,Learn Finance in this Advanced course. Master the fundamentals of Business.,4.37,3362
+c_1089,Graphic Design Mastery Course on edX,edX,False,151.1,https://edx.com/course/c_1089,Learn Graphic Design in this Mastery course. Master the fundamentals of Design.,4.45,1684
+c_1090,Data Mining Advanced Course on FutureLearn,FutureLearn,False,16.01,https://futurelearn.com/course/c_1090,Learn Data Mining in this Advanced course. Master the fundamentals of Data Science.,3.69,3376
+c_1091,Strategy Mastery Course on edX,edX,False,147.42,https://edx.com/course/c_1091,Learn Strategy in this Mastery course. Master the fundamentals of Business.,4.47,2358
+c_1092,Strategy Advanced Course on FutureLearn,FutureLearn,False,105.12,https://futurelearn.com/course/c_1092,Learn Strategy in this Advanced course. Master the fundamentals of Business.,3.55,3549
+c_1093,Management Advanced Course on edX,edX,False,163.15,https://edx.com/course/c_1093,Learn Management in this Advanced course. Master the fundamentals of Business.,4.65,4760
+c_1094,Cyber Defense Mastery Course on Udemy,Udemy,False,166.06,https://udemy.com/course/c_1094,Learn Cyber Defense in this Mastery course. Master the fundamentals of Cybersecurity.,4.79,2712
+c_1095,Prototyping Beginner Course on Udemy,Udemy,False,160.49,https://udemy.com/course/c_1095,Learn Prototyping in this Beginner course. Master the fundamentals of Design.,4.57,1563
+c_1096,Photoshop Beginner Course on Udemy,Udemy,False,182.18,https://udemy.com/course/c_1096,Learn Photoshop in this Beginner course. Master the fundamentals of Design.,4.31,3037
+c_1097,CSS Beginner Course on edX,edX,False,125.88,https://edx.com/course/c_1097,Learn CSS in this Beginner course. Master the fundamentals of Web Development.,4.73,4441
+c_1098,DevOps Advanced Course on Coursera,Coursera,False,49.76,https://coursera.com/course/c_1098,Learn DevOps in this Advanced course. Master the fundamentals of Cloud Computing.,4.92,2333
+c_1099,HTML Beginner Course on FutureLearn,FutureLearn,False,178.47,https://futurelearn.com/course/c_1099,Learn HTML in this Beginner course. Master the fundamentals of Web Development.,3.93,1359
+c_1100,Leadership Beginner Course on Coursera,Coursera,False,144.82,https://coursera.com/course/c_1100,Learn Leadership in this Beginner course. Master the fundamentals of Business.,4.06,2226
+c_1101,Strategy Intermediate Course on edX,edX,False,83.45,https://edx.com/course/c_1101,Learn Strategy in this Intermediate course. Master the fundamentals of Business.,3.84,2171
+c_1102,Python Bootcamp Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1102,Learn Python in this Bootcamp course. Master the fundamentals of Data Science.,4.3,4802
+c_1103,Google Analytics Mastery Course on Coursera,Coursera,False,165.2,https://coursera.com/course/c_1103,Learn Google Analytics in this Mastery course. Master the fundamentals of Marketing.,4.79,3816
+c_1104,Penetration Testing Beginner Course on FutureLearn,FutureLearn,False,91.73,https://futurelearn.com/course/c_1104,Learn Penetration Testing in this Beginner course. Master the fundamentals of Cybersecurity.,3.54,2617
+c_1105,Node.js Beginner Course on Udemy,Udemy,False,175.21,https://udemy.com/course/c_1105,Learn Node.js in this Beginner course. Master the fundamentals of Web Development.,4.05,308
+c_1106,DevOps Mastery Course on FutureLearn,FutureLearn,False,100.66,https://futurelearn.com/course/c_1106,Learn DevOps in this Mastery course. Master the fundamentals of Cloud Computing.,3.52,3081
+c_1107,Full Stack Advanced Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1107,Learn Full Stack in this Advanced course. Master the fundamentals of Web Development.,3.83,1780
+c_1108,Firewalls Mastery Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1108,Learn Firewalls in this Mastery course. Master the fundamentals of Cybersecurity.,3.69,3395
+c_1109,Azure Beginner Course on FutureLearn,FutureLearn,False,15.53,https://futurelearn.com/course/c_1109,Learn Azure in this Beginner course. Master the fundamentals of Cloud Computing.,3.6,2236
+c_1110,Big Data Mastery Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1110,Learn Big Data in this Mastery course. Master the fundamentals of Data Science.,4.62,1321
+c_1111,Python Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1111,Learn Python in this Intermediate course. Master the fundamentals of Data Science.,4.14,780
+c_1112,Prototyping Beginner Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1112,Learn Prototyping in this Beginner course. Master the fundamentals of Design.,4.59,18
+c_1113,Cryptography Intermediate Course on Coursera,Coursera,False,161.7,https://coursera.com/course/c_1113,Learn Cryptography in this Intermediate course. Master the fundamentals of Cybersecurity.,4.53,990
+c_1114,Linux Intermediate Course on Udemy,Udemy,False,124.35,https://udemy.com/course/c_1114,Learn Linux in this Intermediate course. Master the fundamentals of Cybersecurity.,4.79,4659
+c_1115,Finance Bootcamp Course on Udemy,Udemy,False,173.87,https://udemy.com/course/c_1115,Learn Finance in this Bootcamp course. Master the fundamentals of Business.,4.42,1728
+c_1116,Computer Vision Mastery Course on Coursera,Coursera,False,118.63,https://coursera.com/course/c_1116,Learn Computer Vision in this Mastery course. Master the fundamentals of Machine Learning.,4.58,3304
+c_1117,Pandas Advanced Course on Udemy,Udemy,False,108.75,https://udemy.com/course/c_1117,Learn Pandas in this Advanced course. Master the fundamentals of Data Science.,4.57,275
+c_1118,SEO Beginner Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1118,Learn SEO in this Beginner course. Master the fundamentals of Marketing.,3.51,314
+c_1119,Photoshop Beginner Course on FutureLearn,FutureLearn,False,119.95,https://futurelearn.com/course/c_1119,Learn Photoshop in this Beginner course. Master the fundamentals of Design.,4.67,930
+c_1120,PyTorch Advanced Course on edX,edX,False,151.44,https://edx.com/course/c_1120,Learn PyTorch in this Advanced course. Master the fundamentals of Machine Learning.,3.89,2602
+c_1121,Azure Bootcamp Course on FutureLearn,FutureLearn,False,169.96,https://futurelearn.com/course/c_1121,Learn Azure in this Bootcamp course. Master the fundamentals of Cloud Computing.,3.71,4265
+c_1122,Photoshop Intermediate Course on edX,edX,True,0.0,https://edx.com/course/c_1122,Learn Photoshop in this Intermediate course. Master the fundamentals of Design.,3.99,186
+c_1123,Finance Intermediate Course on Udemy,Udemy,False,70.89,https://udemy.com/course/c_1123,Learn Finance in this Intermediate course. Master the fundamentals of Business.,3.56,1656
+c_1124,Firewalls Beginner Course on FutureLearn,FutureLearn,False,45.19,https://futurelearn.com/course/c_1124,Learn Firewalls in this Beginner course. Master the fundamentals of Cybersecurity.,4.46,1871
+c_1125,Big Data Mastery Course on FutureLearn,FutureLearn,False,87.43,https://futurelearn.com/course/c_1125,Learn Big Data in this Mastery course. Master the fundamentals of Data Science.,3.74,922
+c_1126,UI/UX Advanced Course on FutureLearn,FutureLearn,False,53.34,https://futurelearn.com/course/c_1126,Learn UI/UX in this Advanced course. Master the fundamentals of Design.,4.14,2952
+c_1127,TensorFlow Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1127,Learn TensorFlow in this Beginner course. Master the fundamentals of Machine Learning.,4.59,4579
+c_1128,Vue.js Advanced Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1128,Learn Vue.js in this Advanced course. Master the fundamentals of Web Development.,4.21,2449
+c_1129,Azure Advanced Course on edX,edX,False,27.28,https://edx.com/course/c_1129,Learn Azure in this Advanced course. Master the fundamentals of Cloud Computing.,4.18,4078
+c_1130,NumPy Advanced Course on Udemy,Udemy,False,31.59,https://udemy.com/course/c_1130,Learn NumPy in this Advanced course. Master the fundamentals of Data Science.,4.24,2715
+c_1131,Django Mastery Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1131,Learn Django in this Mastery course. Master the fundamentals of Web Development.,3.81,3700
+c_1132,Data Visualization Beginner Course on Coursera,Coursera,False,128.76,https://coursera.com/course/c_1132,Learn Data Visualization in this Beginner course. Master the fundamentals of Data Science.,4.75,2710
+c_1133,Kubernetes Mastery Course on Coursera,Coursera,False,43.83,https://coursera.com/course/c_1133,Learn Kubernetes in this Mastery course. Master the fundamentals of Cloud Computing.,3.89,1681
+c_1134,Management Mastery Course on edX,edX,True,0.0,https://edx.com/course/c_1134,Learn Management in this Mastery course. Master the fundamentals of Business.,4.89,1009
+c_1135,React Mastery Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1135,Learn React in this Mastery course. Master the fundamentals of Web Development.,4.59,4946
+c_1136,Azure Beginner Course on Coursera,Coursera,False,19.04,https://coursera.com/course/c_1136,Learn Azure in this Beginner course. Master the fundamentals of Cloud Computing.,3.53,4496
+c_1137,Terraform Beginner Course on Coursera,Coursera,False,80.85,https://coursera.com/course/c_1137,Learn Terraform in this Beginner course. Master the fundamentals of Cloud Computing.,4.92,503
+c_1138,SQL Bootcamp Course on FutureLearn,FutureLearn,False,16.63,https://futurelearn.com/course/c_1138,Learn SQL in this Bootcamp course. Master the fundamentals of Data Science.,4.93,933
+c_1139,Copywriting Bootcamp Course on Udemy,Udemy,False,49.07,https://udemy.com/course/c_1139,Learn Copywriting in this Bootcamp course. Master the fundamentals of Marketing.,4.78,1931
+c_1140,Project Management Mastery Course on edX,edX,False,22.57,https://edx.com/course/c_1140,Learn Project Management in this Mastery course. Master the fundamentals of Business.,4.26,293
+c_1141,React Bootcamp Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1141,Learn React in this Bootcamp course. Master the fundamentals of Web Development.,4.07,394
+c_1142,AWS Advanced Course on edX,edX,False,90.33,https://edx.com/course/c_1142,Learn AWS in this Advanced course. Master the fundamentals of Cloud Computing.,3.54,3421
+c_1143,Graphic Design Advanced Course on Coursera,Coursera,False,122.03,https://coursera.com/course/c_1143,Learn Graphic Design in this Advanced course. Master the fundamentals of Design.,4.99,724
+c_1144,PyTorch Beginner Course on Coursera,Coursera,False,33.94,https://coursera.com/course/c_1144,Learn PyTorch in this Beginner course. Master the fundamentals of Machine Learning.,4.27,2281
+c_1145,AWS Beginner Course on edX,edX,False,68.66,https://edx.com/course/c_1145,Learn AWS in this Beginner course. Master the fundamentals of Cloud Computing.,4.15,1135
+c_1146,Illustrator Bootcamp Course on edX,edX,True,0.0,https://edx.com/course/c_1146,Learn Illustrator in this Bootcamp course. Master the fundamentals of Design.,4.46,2268
+c_1147,SQL Intermediate Course on FutureLearn,FutureLearn,False,177.18,https://futurelearn.com/course/c_1147,Learn SQL in this Intermediate course. Master the fundamentals of Data Science.,3.95,4328
+c_1148,Illustrator Mastery Course on edX,edX,False,196.18,https://edx.com/course/c_1148,Learn Illustrator in this Mastery course. Master the fundamentals of Design.,4.47,2601
+c_1149,Cryptography Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1149,Learn Cryptography in this Advanced course. Master the fundamentals of Cybersecurity.,3.93,3262
+c_1150,DevOps Mastery Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1150,Learn DevOps in this Mastery course. Master the fundamentals of Cloud Computing.,4.72,728
+c_1151,Microservices Mastery Course on Coursera,Coursera,False,56.99,https://coursera.com/course/c_1151,Learn Microservices in this Mastery course. Master the fundamentals of Cloud Computing.,4.82,1629
+c_1152,UI/UX Mastery Course on Coursera,Coursera,False,38.17,https://coursera.com/course/c_1152,Learn UI/UX in this Mastery course. Master the fundamentals of Design.,3.89,3609
+c_1153,Cyber Defense Intermediate Course on edX,edX,False,155.71,https://edx.com/course/c_1153,Learn Cyber Defense in this Intermediate course. Master the fundamentals of Cybersecurity.,4.65,705
+c_1154,Prototyping Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1154,Learn Prototyping in this Advanced course. Master the fundamentals of Design.,3.91,4327
+c_1155,Cyber Defense Bootcamp Course on Coursera,Coursera,False,56.43,https://coursera.com/course/c_1155,Learn Cyber Defense in this Bootcamp course. Master the fundamentals of Cybersecurity.,4.41,2289
+c_1156,Google Cloud Beginner Course on Udemy,Udemy,False,54.95,https://udemy.com/course/c_1156,Learn Google Cloud in this Beginner course. Master the fundamentals of Cloud Computing.,4.55,272
+c_1157,Node.js Bootcamp Course on Coursera,Coursera,False,21.16,https://coursera.com/course/c_1157,Learn Node.js in this Bootcamp course. Master the fundamentals of Web Development.,4.06,1270
+c_1158,PyTorch Bootcamp Course on edX,edX,True,0.0,https://edx.com/course/c_1158,Learn PyTorch in this Bootcamp course. Master the fundamentals of Machine Learning.,3.97,2783
+c_1159,Branding Bootcamp Course on edX,edX,False,189.32,https://edx.com/course/c_1159,Learn Branding in this Bootcamp course. Master the fundamentals of Marketing.,4.22,4306
+c_1160,Photoshop Intermediate Course on edX,edX,False,143.02,https://edx.com/course/c_1160,Learn Photoshop in this Intermediate course. Master the fundamentals of Design.,3.84,3635
+c_1161,Cyber Defense Bootcamp Course on edX,edX,False,170.66,https://edx.com/course/c_1161,Learn Cyber Defense in this Bootcamp course. Master the fundamentals of Cybersecurity.,3.87,1264
+c_1162,Full Stack Bootcamp Course on Udemy,Udemy,False,178.97,https://udemy.com/course/c_1162,Learn Full Stack in this Bootcamp course. Master the fundamentals of Web Development.,4.1,3833
+c_1163,Kubernetes Mastery Course on edX,edX,False,195.59,https://edx.com/course/c_1163,Learn Kubernetes in this Mastery course. Master the fundamentals of Cloud Computing.,4.4,2693
+c_1164,AWS Intermediate Course on edX,edX,False,65.23,https://edx.com/course/c_1164,Learn AWS in this Intermediate course. Master the fundamentals of Cloud Computing.,3.91,3561
+c_1165,Leadership Beginner Course on edX,edX,False,199.4,https://edx.com/course/c_1165,Learn Leadership in this Beginner course. Master the fundamentals of Business.,4.71,4816
+c_1166,Google Analytics Intermediate Course on Coursera,Coursera,False,178.45,https://coursera.com/course/c_1166,Learn Google Analytics in this Intermediate course. Master the fundamentals of Marketing.,4.48,24
+c_1167,Graphic Design Mastery Course on edX,edX,False,194.44,https://edx.com/course/c_1167,Learn Graphic Design in this Mastery course. Master the fundamentals of Design.,4.93,1516
+c_1168,CSS Intermediate Course on Coursera,Coursera,False,78.04,https://coursera.com/course/c_1168,Learn CSS in this Intermediate course. Master the fundamentals of Web Development.,4.98,1907
+c_1169,Strategy Mastery Course on edX,edX,False,151.73,https://edx.com/course/c_1169,Learn Strategy in this Mastery course. Master the fundamentals of Business.,3.77,221
+c_1170,Full Stack Advanced Course on edX,edX,False,101.77,https://edx.com/course/c_1170,Learn Full Stack in this Advanced course. Master the fundamentals of Web Development.,4.83,2714
+c_1171,Artificial Intelligence Bootcamp Course on Udemy,Udemy,False,104.18,https://udemy.com/course/c_1171,Learn Artificial Intelligence in this Bootcamp course. Master the fundamentals of Machine Learning.,4.12,4016
+c_1172,Firewalls Bootcamp Course on Udemy,Udemy,False,125.97,https://udemy.com/course/c_1172,Learn Firewalls in this Bootcamp course. Master the fundamentals of Cybersecurity.,4.77,1214
+c_1173,Data Mining Mastery Course on FutureLearn,FutureLearn,False,46.97,https://futurelearn.com/course/c_1173,Learn Data Mining in this Mastery course. Master the fundamentals of Data Science.,4.56,1108
+c_1174,Illustrator Beginner Course on Coursera,Coursera,False,18.53,https://coursera.com/course/c_1174,Learn Illustrator in this Beginner course. Master the fundamentals of Design.,3.86,1447
+c_1175,Illustrator Beginner Course on FutureLearn,FutureLearn,False,26.56,https://futurelearn.com/course/c_1175,Learn Illustrator in this Beginner course. Master the fundamentals of Design.,4.19,2961
+c_1176,DevOps Intermediate Course on edX,edX,False,33.8,https://edx.com/course/c_1176,Learn DevOps in this Intermediate course. Master the fundamentals of Cloud Computing.,4.94,4288
+c_1177,TypeScript Advanced Course on Coursera,Coursera,False,56.6,https://coursera.com/course/c_1177,Learn TypeScript in this Advanced course. Master the fundamentals of Web Development.,4.33,1475
+c_1178,Illustrator Intermediate Course on Coursera,Coursera,False,140.68,https://coursera.com/course/c_1178,Learn Illustrator in this Intermediate course. Master the fundamentals of Design.,3.51,2860
+c_1179,Django Mastery Course on Udemy,Udemy,False,24.9,https://udemy.com/course/c_1179,Learn Django in this Mastery course. Master the fundamentals of Web Development.,3.74,647
+c_1180,Cryptography Advanced Course on Coursera,Coursera,False,71.66,https://coursera.com/course/c_1180,Learn Cryptography in this Advanced course. Master the fundamentals of Cybersecurity.,3.67,1587
+c_1181,Statistics Bootcamp Course on edX,edX,False,24.38,https://edx.com/course/c_1181,Learn Statistics in this Bootcamp course. Master the fundamentals of Data Science.,5.0,4654
+c_1182,Penetration Testing Intermediate Course on edX,edX,False,105.34,https://edx.com/course/c_1182,Learn Penetration Testing in this Intermediate course. Master the fundamentals of Cybersecurity.,4.43,775
+c_1183,Adobe XD Advanced Course on Coursera,Coursera,False,97.28,https://coursera.com/course/c_1183,Learn Adobe XD in this Advanced course. Master the fundamentals of Design.,4.56,4411
+c_1184,Copywriting Bootcamp Course on Udemy,Udemy,False,30.93,https://udemy.com/course/c_1184,Learn Copywriting in this Bootcamp course. Master the fundamentals of Marketing.,4.29,3584
+c_1185,Photoshop Bootcamp Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1185,Learn Photoshop in this Bootcamp course. Master the fundamentals of Design.,3.6,4402
+c_1186,TensorFlow Bootcamp Course on Udemy,Udemy,False,92.1,https://udemy.com/course/c_1186,Learn TensorFlow in this Bootcamp course. Master the fundamentals of Machine Learning.,4.38,4125
+c_1187,Node.js Beginner Course on FutureLearn,FutureLearn,False,172.25,https://futurelearn.com/course/c_1187,Learn Node.js in this Beginner course. Master the fundamentals of Web Development.,3.92,4380
+c_1188,Management Bootcamp Course on Coursera,Coursera,False,112.5,https://coursera.com/course/c_1188,Learn Management in this Bootcamp course. Master the fundamentals of Business.,4.45,4949
+c_1189,Big Data Mastery Course on FutureLearn,FutureLearn,False,158.8,https://futurelearn.com/course/c_1189,Learn Big Data in this Mastery course. Master the fundamentals of Data Science.,3.78,196
+c_1190,Kubernetes Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1190,Learn Kubernetes in this Intermediate course. Master the fundamentals of Cloud Computing.,3.98,1743
+c_1191,Data Visualization Mastery Course on edX,edX,True,0.0,https://edx.com/course/c_1191,Learn Data Visualization in this Mastery course. Master the fundamentals of Data Science.,4.21,1131
+c_1192,Cyber Defense Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1192,Learn Cyber Defense in this Intermediate course. Master the fundamentals of Cybersecurity.,4.48,270
+c_1193,Project Management Intermediate Course on FutureLearn,FutureLearn,False,175.86,https://futurelearn.com/course/c_1193,Learn Project Management in this Intermediate course. Master the fundamentals of Business.,4.64,4743
+c_1194,Project Management Bootcamp Course on edX,edX,False,140.96,https://edx.com/course/c_1194,Learn Project Management in this Bootcamp course. Master the fundamentals of Business.,4.63,2706
+c_1195,React Bootcamp Course on Coursera,Coursera,False,51.8,https://coursera.com/course/c_1195,Learn React in this Bootcamp course. Master the fundamentals of Web Development.,3.69,3141
+c_1196,TensorFlow Bootcamp Course on FutureLearn,FutureLearn,False,153.12,https://futurelearn.com/course/c_1196,Learn TensorFlow in this Bootcamp course. Master the fundamentals of Machine Learning.,4.93,1018
+c_1197,Network Security Beginner Course on Udemy,Udemy,False,24.66,https://udemy.com/course/c_1197,Learn Network Security in this Beginner course. Master the fundamentals of Cybersecurity.,4.38,2428
+c_1198,Branding Advanced Course on edX,edX,False,90.45,https://edx.com/course/c_1198,Learn Branding in this Advanced course. Master the fundamentals of Marketing.,4.57,4112
+c_1199,NumPy Bootcamp Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1199,Learn NumPy in this Bootcamp course. Master the fundamentals of Data Science.,4.69,4301
+c_1200,Google Analytics Bootcamp Course on Udemy,Udemy,False,24.75,https://udemy.com/course/c_1200,Learn Google Analytics in this Bootcamp course. Master the fundamentals of Marketing.,4.11,1566
+c_1201,Data Visualization Mastery Course on Coursera,Coursera,False,53.14,https://coursera.com/course/c_1201,Learn Data Visualization in this Mastery course. Master the fundamentals of Data Science.,4.08,4799
+c_1202,Python Beginner Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1202,Learn Python in this Beginner course. Master the fundamentals of Data Science.,3.56,961
+c_1203,Illustrator Intermediate Course on edX,edX,False,116.88,https://edx.com/course/c_1203,Learn Illustrator in this Intermediate course. Master the fundamentals of Design.,4.91,3210
+c_1204,Communication Mastery Course on Udemy,Udemy,False,86.29,https://udemy.com/course/c_1204,Learn Communication in this Mastery course. Master the fundamentals of Business.,4.09,1307
+c_1205,Graphic Design Bootcamp Course on edX,edX,False,127.07,https://edx.com/course/c_1205,Learn Graphic Design in this Bootcamp course. Master the fundamentals of Design.,4.16,4756
+c_1206,Linux Bootcamp Course on Udemy,Udemy,False,41.96,https://udemy.com/course/c_1206,Learn Linux in this Bootcamp course. Master the fundamentals of Cybersecurity.,5.0,3175
+c_1207,Python Bootcamp Course on FutureLearn,FutureLearn,False,40.44,https://futurelearn.com/course/c_1207,Learn Python in this Bootcamp course. Master the fundamentals of Machine Learning.,3.51,2785
+c_1208,Artificial Intelligence Advanced Course on Udemy,Udemy,False,83.18,https://udemy.com/course/c_1208,Learn Artificial Intelligence in this Advanced course. Master the fundamentals of Machine Learning.,4.53,2675
+c_1209,Deep Learning Advanced Course on edX,edX,False,102.14,https://edx.com/course/c_1209,Learn Deep Learning in this Advanced course. Master the fundamentals of Machine Learning.,4.16,236
+c_1210,Cyber Defense Beginner Course on Coursera,Coursera,False,167.46,https://coursera.com/course/c_1210,Learn Cyber Defense in this Beginner course. Master the fundamentals of Cybersecurity.,3.93,1756
+c_1211,Project Management Intermediate Course on Udemy,Udemy,False,103.01,https://udemy.com/course/c_1211,Learn Project Management in this Intermediate course. Master the fundamentals of Business.,4.31,2741
+c_1212,Kubernetes Mastery Course on FutureLearn,FutureLearn,False,139.22,https://futurelearn.com/course/c_1212,Learn Kubernetes in this Mastery course. Master the fundamentals of Cloud Computing.,4.62,1597
+c_1213,Pandas Bootcamp Course on FutureLearn,FutureLearn,False,126.0,https://futurelearn.com/course/c_1213,Learn Pandas in this Bootcamp course. Master the fundamentals of Data Science.,3.55,2094
+c_1214,HTML Beginner Course on Coursera,Coursera,False,168.03,https://coursera.com/course/c_1214,Learn HTML in this Beginner course. Master the fundamentals of Web Development.,4.88,3869
+c_1215,Management Beginner Course on Udemy,Udemy,False,125.32,https://udemy.com/course/c_1215,Learn Management in this Beginner course. Master the fundamentals of Business.,4.2,405
+c_1216,Social Media Beginner Course on Coursera,Coursera,False,70.04,https://coursera.com/course/c_1216,Learn Social Media in this Beginner course. Master the fundamentals of Marketing.,4.94,2088
+c_1217,Communication Advanced Course on edX,edX,False,199.23,https://edx.com/course/c_1217,Learn Communication in this Advanced course. Master the fundamentals of Business.,4.44,3172
+c_1218,Terraform Beginner Course on Udemy,Udemy,False,43.54,https://udemy.com/course/c_1218,Learn Terraform in this Beginner course. Master the fundamentals of Cloud Computing.,4.4,4450
+c_1219,Copywriting Bootcamp Course on edX,edX,False,145.22,https://edx.com/course/c_1219,Learn Copywriting in this Bootcamp course. Master the fundamentals of Marketing.,4.98,4870
+c_1220,Ethical Hacking Bootcamp Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1220,Learn Ethical Hacking in this Bootcamp course. Master the fundamentals of Cybersecurity.,3.94,4792
+c_1221,Kubernetes Bootcamp Course on edX,edX,True,0.0,https://edx.com/course/c_1221,Learn Kubernetes in this Bootcamp course. Master the fundamentals of Cloud Computing.,4.55,1833
+c_1222,Graphic Design Mastery Course on Udemy,Udemy,False,81.89,https://udemy.com/course/c_1222,Learn Graphic Design in this Mastery course. Master the fundamentals of Design.,4.1,1276
+c_1223,Copywriting Intermediate Course on Coursera,Coursera,False,90.74,https://coursera.com/course/c_1223,Learn Copywriting in this Intermediate course. Master the fundamentals of Marketing.,3.52,2976
+c_1224,Python Beginner Course on Coursera,Coursera,False,133.47,https://coursera.com/course/c_1224,Learn Python in this Beginner course. Master the fundamentals of Data Science.,4.18,4542
+c_1225,DevOps Advanced Course on edX,edX,True,0.0,https://edx.com/course/c_1225,Learn DevOps in this Advanced course. Master the fundamentals of Cloud Computing.,4.7,234
+c_1226,NumPy Intermediate Course on edX,edX,False,138.92,https://edx.com/course/c_1226,Learn NumPy in this Intermediate course. Master the fundamentals of Data Science.,4.09,3751
+c_1227,Network Security Advanced Course on edX,edX,False,75.84,https://edx.com/course/c_1227,Learn Network Security in this Advanced course. Master the fundamentals of Cybersecurity.,3.74,3573
+c_1228,CSS Bootcamp Course on edX,edX,False,52.61,https://edx.com/course/c_1228,Learn CSS in this Bootcamp course. Master the fundamentals of Web Development.,4.97,2456
+c_1229,Firewalls Mastery Course on Udemy,Udemy,False,180.87,https://udemy.com/course/c_1229,Learn Firewalls in this Mastery course. Master the fundamentals of Cybersecurity.,3.73,3075
+c_1230,Network Security Beginner Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1230,Learn Network Security in this Beginner course. Master the fundamentals of Cybersecurity.,3.58,4192
+c_1231,Artificial Intelligence Bootcamp Course on Udemy,Udemy,False,58.71,https://udemy.com/course/c_1231,Learn Artificial Intelligence in this Bootcamp course. Master the fundamentals of Machine Learning.,4.78,1350
+c_1232,Data Mining Mastery Course on edX,edX,False,97.35,https://edx.com/course/c_1232,Learn Data Mining in this Mastery course. Master the fundamentals of Data Science.,4.88,3046
+c_1233,Photoshop Intermediate Course on Udemy,Udemy,False,124.51,https://udemy.com/course/c_1233,Learn Photoshop in this Intermediate course. Master the fundamentals of Design.,4.64,1917
+c_1234,Cryptography Intermediate Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1234,Learn Cryptography in this Intermediate course. Master the fundamentals of Cybersecurity.,3.7,4127
+c_1235,Photoshop Intermediate Course on Udemy,Udemy,False,134.82,https://udemy.com/course/c_1235,Learn Photoshop in this Intermediate course. Master the fundamentals of Design.,3.69,4850
+c_1236,NLP Mastery Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1236,Learn NLP in this Mastery course. Master the fundamentals of Machine Learning.,4.06,3695
+c_1237,Adobe XD Intermediate Course on Udemy,Udemy,False,23.31,https://udemy.com/course/c_1237,Learn Adobe XD in this Intermediate course. Master the fundamentals of Design.,3.88,953
+c_1238,CSS Intermediate Course on Udemy,Udemy,False,49.48,https://udemy.com/course/c_1238,Learn CSS in this Intermediate course. Master the fundamentals of Web Development.,4.89,1977
+c_1239,Google Analytics Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1239,Learn Google Analytics in this Beginner course. Master the fundamentals of Marketing.,3.91,2894
+c_1240,Finance Mastery Course on Udemy,Udemy,False,20.19,https://udemy.com/course/c_1240,Learn Finance in this Mastery course. Master the fundamentals of Business.,3.89,752
+c_1241,Deep Learning Bootcamp Course on Udemy,Udemy,False,22.95,https://udemy.com/course/c_1241,Learn Deep Learning in this Bootcamp course. Master the fundamentals of Machine Learning.,4.56,2298
+c_1242,Firewalls Advanced Course on edX,edX,False,55.3,https://edx.com/course/c_1242,Learn Firewalls in this Advanced course. Master the fundamentals of Cybersecurity.,4.82,3055
+c_1243,HTML Bootcamp Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1243,Learn HTML in this Bootcamp course. Master the fundamentals of Web Development.,4.39,955
+c_1244,Digital Marketing Bootcamp Course on FutureLearn,FutureLearn,False,180.14,https://futurelearn.com/course/c_1244,Learn Digital Marketing in this Bootcamp course. Master the fundamentals of Marketing.,4.68,1722
+c_1245,Reinforcement Learning Intermediate Course on Udemy,Udemy,False,133.8,https://udemy.com/course/c_1245,Learn Reinforcement Learning in this Intermediate course. Master the fundamentals of Machine Learning.,3.99,68
+c_1246,Copywriting Advanced Course on Coursera,Coursera,False,31.64,https://coursera.com/course/c_1246,Learn Copywriting in this Advanced course. Master the fundamentals of Marketing.,4.49,1167
+c_1247,Statistics Bootcamp Course on edX,edX,False,130.01,https://edx.com/course/c_1247,Learn Statistics in this Bootcamp course. Master the fundamentals of Data Science.,3.5,3215
+c_1248,Kubernetes Beginner Course on FutureLearn,FutureLearn,False,81.14,https://futurelearn.com/course/c_1248,Learn Kubernetes in this Beginner course. Master the fundamentals of Cloud Computing.,4.81,3988
+c_1249,UI/UX Bootcamp Course on Coursera,Coursera,False,57.66,https://coursera.com/course/c_1249,Learn UI/UX in this Bootcamp course. Master the fundamentals of Design.,3.79,552
+c_1250,Strategy Mastery Course on FutureLearn,FutureLearn,False,135.09,https://futurelearn.com/course/c_1250,Learn Strategy in this Mastery course. Master the fundamentals of Business.,4.76,3359
+c_1251,Network Security Advanced Course on edX,edX,False,68.51,https://edx.com/course/c_1251,Learn Network Security in this Advanced course. Master the fundamentals of Cybersecurity.,3.61,354
+c_1252,Adobe XD Bootcamp Course on FutureLearn,FutureLearn,False,12.71,https://futurelearn.com/course/c_1252,Learn Adobe XD in this Bootcamp course. Master the fundamentals of Design.,3.82,3906
+c_1253,DevOps Mastery Course on edX,edX,False,183.67,https://edx.com/course/c_1253,Learn DevOps in this Mastery course. Master the fundamentals of Cloud Computing.,3.81,1430
+c_1254,Branding Bootcamp Course on Coursera,Coursera,False,40.0,https://coursera.com/course/c_1254,Learn Branding in this Bootcamp course. Master the fundamentals of Marketing.,4.97,1790
+c_1255,SEO Advanced Course on FutureLearn,FutureLearn,False,165.77,https://futurelearn.com/course/c_1255,Learn SEO in this Advanced course. Master the fundamentals of Marketing.,4.99,1866
+c_1256,Big Data Beginner Course on Coursera,Coursera,False,188.15,https://coursera.com/course/c_1256,Learn Big Data in this Beginner course. Master the fundamentals of Data Science.,4.74,3803
+c_1257,Illustrator Bootcamp Course on edX,edX,False,154.25,https://edx.com/course/c_1257,Learn Illustrator in this Bootcamp course. Master the fundamentals of Design.,4.71,4296
+c_1258,Finance Beginner Course on Coursera,Coursera,False,16.25,https://coursera.com/course/c_1258,Learn Finance in this Beginner course. Master the fundamentals of Business.,4.79,925
+c_1259,Pandas Mastery Course on edX,edX,False,94.86,https://edx.com/course/c_1259,Learn Pandas in this Mastery course. Master the fundamentals of Data Science.,3.61,1288
+c_1260,Strategy Mastery Course on edX,edX,False,45.2,https://edx.com/course/c_1260,Learn Strategy in this Mastery course. Master the fundamentals of Business.,4.0,363
+c_1261,Branding Advanced Course on Coursera,Coursera,False,125.24,https://coursera.com/course/c_1261,Learn Branding in this Advanced course. Master the fundamentals of Marketing.,4.43,2346
+c_1262,React Advanced Course on FutureLearn,FutureLearn,False,123.26,https://futurelearn.com/course/c_1262,Learn React in this Advanced course. Master the fundamentals of Web Development.,4.38,4406
+c_1263,Adobe XD Bootcamp Course on edX,edX,False,98.39,https://edx.com/course/c_1263,Learn Adobe XD in this Bootcamp course. Master the fundamentals of Design.,4.28,2606
+c_1264,Copywriting Intermediate Course on FutureLearn,FutureLearn,False,75.31,https://futurelearn.com/course/c_1264,Learn Copywriting in this Intermediate course. Master the fundamentals of Marketing.,4.37,246
+c_1265,Data Visualization Advanced Course on FutureLearn,FutureLearn,False,145.78,https://futurelearn.com/course/c_1265,Learn Data Visualization in this Advanced course. Master the fundamentals of Data Science.,3.54,1771
+c_1266,Management Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1266,Learn Management in this Advanced course. Master the fundamentals of Business.,4.53,4266
+c_1267,Content Marketing Mastery Course on edX,edX,False,81.16,https://edx.com/course/c_1267,Learn Content Marketing in this Mastery course. Master the fundamentals of Marketing.,4.47,2026
+c_1268,Firewalls Advanced Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1268,Learn Firewalls in this Advanced course. Master the fundamentals of Cybersecurity.,4.43,4846
+c_1269,Strategy Intermediate Course on Udemy,Udemy,False,90.41,https://udemy.com/course/c_1269,Learn Strategy in this Intermediate course. Master the fundamentals of Business.,4.26,2866
+c_1270,Penetration Testing Beginner Course on FutureLearn,FutureLearn,False,76.54,https://futurelearn.com/course/c_1270,Learn Penetration Testing in this Beginner course. Master the fundamentals of Cybersecurity.,4.38,4184
+c_1271,Firewalls Intermediate Course on FutureLearn,FutureLearn,False,154.26,https://futurelearn.com/course/c_1271,Learn Firewalls in this Intermediate course. Master the fundamentals of Cybersecurity.,4.52,1195
+c_1272,Full Stack Advanced Course on Coursera,Coursera,False,100.02,https://coursera.com/course/c_1272,Learn Full Stack in this Advanced course. Master the fundamentals of Web Development.,3.79,1418
+c_1273,Python Bootcamp Course on Coursera,Coursera,False,185.9,https://coursera.com/course/c_1273,Learn Python in this Bootcamp course. Master the fundamentals of Machine Learning.,3.58,2524
+c_1274,PyTorch Bootcamp Course on edX,edX,False,91.8,https://edx.com/course/c_1274,Learn PyTorch in this Bootcamp course. Master the fundamentals of Machine Learning.,4.48,2579
+c_1275,Big Data Intermediate Course on FutureLearn,FutureLearn,False,49.02,https://futurelearn.com/course/c_1275,Learn Big Data in this Intermediate course. Master the fundamentals of Data Science.,4.88,1934
+c_1276,Copywriting Intermediate Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1276,Learn Copywriting in this Intermediate course. Master the fundamentals of Marketing.,4.25,4932
+c_1277,Firewalls Advanced Course on FutureLearn,FutureLearn,False,64.38,https://futurelearn.com/course/c_1277,Learn Firewalls in this Advanced course. Master the fundamentals of Cybersecurity.,3.79,368
+c_1278,Vue.js Advanced Course on FutureLearn,FutureLearn,False,100.44,https://futurelearn.com/course/c_1278,Learn Vue.js in this Advanced course. Master the fundamentals of Web Development.,3.83,1568
+c_1279,Google Cloud Advanced Course on FutureLearn,FutureLearn,False,46.6,https://futurelearn.com/course/c_1279,Learn Google Cloud in this Advanced course. Master the fundamentals of Cloud Computing.,3.52,2320
+c_1280,Prototyping Advanced Course on edX,edX,False,95.61,https://edx.com/course/c_1280,Learn Prototyping in this Advanced course. Master the fundamentals of Design.,4.54,3432
+c_1281,Illustrator Bootcamp Course on FutureLearn,FutureLearn,False,80.44,https://futurelearn.com/course/c_1281,Learn Illustrator in this Bootcamp course. Master the fundamentals of Design.,4.51,4725
+c_1282,Python Beginner Course on edX,edX,False,122.83,https://edx.com/course/c_1282,Learn Python in this Beginner course. Master the fundamentals of Data Science.,4.66,2633
+c_1283,JavaScript Beginner Course on Coursera,Coursera,False,54.36,https://coursera.com/course/c_1283,Learn JavaScript in this Beginner course. Master the fundamentals of Web Development.,4.02,2297
+c_1284,Scikit-Learn Mastery Course on Coursera,Coursera,False,152.57,https://coursera.com/course/c_1284,Learn Scikit-Learn in this Mastery course. Master the fundamentals of Machine Learning.,4.9,1744
+c_1285,PyTorch Beginner Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1285,Learn PyTorch in this Beginner course. Master the fundamentals of Machine Learning.,3.84,2788
+c_1286,Big Data Mastery Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1286,Learn Big Data in this Mastery course. Master the fundamentals of Data Science.,3.86,4031
+c_1287,Social Media Advanced Course on Udemy,Udemy,False,40.2,https://udemy.com/course/c_1287,Learn Social Media in this Advanced course. Master the fundamentals of Marketing.,3.53,1687
+c_1288,Reinforcement Learning Bootcamp Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1288,Learn Reinforcement Learning in this Bootcamp course. Master the fundamentals of Machine Learning.,3.93,2223
+c_1289,Figma Mastery Course on edX,edX,True,0.0,https://edx.com/course/c_1289,Learn Figma in this Mastery course. Master the fundamentals of Design.,4.7,4620
+c_1290,NumPy Beginner Course on Coursera,Coursera,False,156.68,https://coursera.com/course/c_1290,Learn NumPy in this Beginner course. Master the fundamentals of Data Science.,4.72,570
+c_1291,Digital Marketing Beginner Course on edX,edX,False,105.58,https://edx.com/course/c_1291,Learn Digital Marketing in this Beginner course. Master the fundamentals of Marketing.,4.32,1081
+c_1292,Entrepreneurship Bootcamp Course on Coursera,Coursera,False,25.22,https://coursera.com/course/c_1292,Learn Entrepreneurship in this Bootcamp course. Master the fundamentals of Business.,4.0,2992
+c_1293,Google Analytics Mastery Course on Coursera,Coursera,False,94.37,https://coursera.com/course/c_1293,Learn Google Analytics in this Mastery course. Master the fundamentals of Marketing.,4.27,3212
+c_1294,Cyber Defense Bootcamp Course on Coursera,Coursera,False,195.75,https://coursera.com/course/c_1294,Learn Cyber Defense in this Bootcamp course. Master the fundamentals of Cybersecurity.,3.74,1167
+c_1295,Statistics Bootcamp Course on Coursera,Coursera,False,81.97,https://coursera.com/course/c_1295,Learn Statistics in this Bootcamp course. Master the fundamentals of Data Science.,4.86,697
+c_1296,NLP Mastery Course on FutureLearn,FutureLearn,False,85.54,https://futurelearn.com/course/c_1296,Learn NLP in this Mastery course. Master the fundamentals of Machine Learning.,4.88,2497
+c_1297,Strategy Beginner Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1297,Learn Strategy in this Beginner course. Master the fundamentals of Business.,4.97,3698
+c_1298,Vue.js Mastery Course on edX,edX,False,182.05,https://edx.com/course/c_1298,Learn Vue.js in this Mastery course. Master the fundamentals of Web Development.,4.15,367
+c_1299,Ethical Hacking Intermediate Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1299,Learn Ethical Hacking in this Intermediate course. Master the fundamentals of Cybersecurity.,4.33,3498
+c_1300,JavaScript Beginner Course on Coursera,Coursera,False,71.22,https://coursera.com/course/c_1300,Learn JavaScript in this Beginner course. Master the fundamentals of Web Development.,3.66,4646
+c_1301,SEO Bootcamp Course on FutureLearn,FutureLearn,False,93.45,https://futurelearn.com/course/c_1301,Learn SEO in this Bootcamp course. Master the fundamentals of Marketing.,3.89,1787
+c_1302,Azure Bootcamp Course on Udemy,Udemy,False,148.94,https://udemy.com/course/c_1302,Learn Azure in this Bootcamp course. Master the fundamentals of Cloud Computing.,4.19,4283
+c_1303,DevOps Intermediate Course on edX,edX,False,133.96,https://edx.com/course/c_1303,Learn DevOps in this Intermediate course. Master the fundamentals of Cloud Computing.,4.64,2306
+c_1304,TensorFlow Beginner Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1304,Learn TensorFlow in this Beginner course. Master the fundamentals of Machine Learning.,4.19,1642
+c_1305,NumPy Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1305,Learn NumPy in this Beginner course. Master the fundamentals of Data Science.,3.51,349
+c_1306,SEO Intermediate Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1306,Learn SEO in this Intermediate course. Master the fundamentals of Marketing.,4.28,3314
+c_1307,PyTorch Beginner Course on Udemy,Udemy,False,78.96,https://udemy.com/course/c_1307,Learn PyTorch in this Beginner course. Master the fundamentals of Machine Learning.,3.95,414
+c_1308,Python Intermediate Course on Coursera,Coursera,False,116.11,https://coursera.com/course/c_1308,Learn Python in this Intermediate course. Master the fundamentals of Data Science.,3.92,2948
+c_1309,Django Beginner Course on Coursera,Coursera,False,161.93,https://coursera.com/course/c_1309,Learn Django in this Beginner course. Master the fundamentals of Web Development.,3.68,3823
+c_1310,Strategy Advanced Course on edX,edX,False,75.52,https://edx.com/course/c_1310,Learn Strategy in this Advanced course. Master the fundamentals of Business.,3.76,4403
+c_1311,Communication Advanced Course on edX,edX,False,115.93,https://edx.com/course/c_1311,Learn Communication in this Advanced course. Master the fundamentals of Business.,4.04,789
+c_1312,Full Stack Mastery Course on edX,edX,False,183.19,https://edx.com/course/c_1312,Learn Full Stack in this Mastery course. Master the fundamentals of Web Development.,4.88,3339
+c_1313,Pandas Mastery Course on edX,edX,True,0.0,https://edx.com/course/c_1313,Learn Pandas in this Mastery course. Master the fundamentals of Data Science.,4.83,3116
+c_1314,AWS Intermediate Course on Coursera,Coursera,False,193.92,https://coursera.com/course/c_1314,Learn AWS in this Intermediate course. Master the fundamentals of Cloud Computing.,4.24,4949
+c_1315,Adobe XD Bootcamp Course on Udemy,Udemy,False,199.49,https://udemy.com/course/c_1315,Learn Adobe XD in this Bootcamp course. Master the fundamentals of Design.,3.78,2369
+c_1316,Data Mining Bootcamp Course on edX,edX,True,0.0,https://edx.com/course/c_1316,Learn Data Mining in this Bootcamp course. Master the fundamentals of Data Science.,4.55,3323
+c_1317,Kubernetes Mastery Course on Udemy,Udemy,False,64.52,https://udemy.com/course/c_1317,Learn Kubernetes in this Mastery course. Master the fundamentals of Cloud Computing.,3.68,3952
+c_1318,Firewalls Intermediate Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1318,Learn Firewalls in this Intermediate course. Master the fundamentals of Cybersecurity.,4.96,361
+c_1319,SQL Intermediate Course on FutureLearn,FutureLearn,False,158.49,https://futurelearn.com/course/c_1319,Learn SQL in this Intermediate course. Master the fundamentals of Data Science.,5.0,630
+c_1320,Python Intermediate Course on Udemy,Udemy,False,120.98,https://udemy.com/course/c_1320,Learn Python in this Intermediate course. Master the fundamentals of Machine Learning.,4.7,4680
+c_1321,PyTorch Advanced Course on FutureLearn,FutureLearn,False,71.32,https://futurelearn.com/course/c_1321,Learn PyTorch in this Advanced course. Master the fundamentals of Machine Learning.,3.83,3215
+c_1322,Strategy Bootcamp Course on FutureLearn,FutureLearn,False,170.04,https://futurelearn.com/course/c_1322,Learn Strategy in this Bootcamp course. Master the fundamentals of Business.,3.62,423
+c_1323,Branding Beginner Course on Udemy,Udemy,False,179.53,https://udemy.com/course/c_1323,Learn Branding in this Beginner course. Master the fundamentals of Marketing.,4.03,2827
+c_1324,Communication Intermediate Course on FutureLearn,FutureLearn,False,198.43,https://futurelearn.com/course/c_1324,Learn Communication in this Intermediate course. Master the fundamentals of Business.,3.91,33
+c_1325,Finance Advanced Course on Coursera,Coursera,False,81.56,https://coursera.com/course/c_1325,Learn Finance in this Advanced course. Master the fundamentals of Business.,4.04,301
+c_1326,NLP Bootcamp Course on edX,edX,False,184.66,https://edx.com/course/c_1326,Learn NLP in this Bootcamp course. Master the fundamentals of Machine Learning.,4.37,3303
+c_1327,Data Mining Intermediate Course on edX,edX,False,33.68,https://edx.com/course/c_1327,Learn Data Mining in this Intermediate course. Master the fundamentals of Data Science.,3.76,2575
+c_1328,Reinforcement Learning Intermediate Course on FutureLearn,FutureLearn,False,12.79,https://futurelearn.com/course/c_1328,Learn Reinforcement Learning in this Intermediate course. Master the fundamentals of Machine Learning.,4.55,4105
+c_1329,TypeScript Mastery Course on edX,edX,False,131.84,https://edx.com/course/c_1329,Learn TypeScript in this Mastery course. Master the fundamentals of Web Development.,3.9,2024
+c_1330,Linux Mastery Course on Coursera,Coursera,False,145.16,https://coursera.com/course/c_1330,Learn Linux in this Mastery course. Master the fundamentals of Cybersecurity.,4.66,897
+c_1331,Figma Mastery Course on FutureLearn,FutureLearn,False,18.34,https://futurelearn.com/course/c_1331,Learn Figma in this Mastery course. Master the fundamentals of Design.,3.73,3465
+c_1332,Illustrator Mastery Course on Coursera,Coursera,False,18.75,https://coursera.com/course/c_1332,Learn Illustrator in this Mastery course. Master the fundamentals of Design.,4.13,2278
+c_1333,Big Data Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1333,Learn Big Data in this Beginner course. Master the fundamentals of Data Science.,4.83,305
+c_1334,Terraform Advanced Course on Udemy,Udemy,False,36.57,https://udemy.com/course/c_1334,Learn Terraform in this Advanced course. Master the fundamentals of Cloud Computing.,4.23,435
+c_1335,Computer Vision Advanced Course on Coursera,Coursera,False,195.97,https://coursera.com/course/c_1335,Learn Computer Vision in this Advanced course. Master the fundamentals of Machine Learning.,3.9,4941
+c_1336,Python Beginner Course on FutureLearn,FutureLearn,False,75.7,https://futurelearn.com/course/c_1336,Learn Python in this Beginner course. Master the fundamentals of Machine Learning.,4.64,474
+c_1337,Ethical Hacking Mastery Course on Udemy,Udemy,False,140.26,https://udemy.com/course/c_1337,Learn Ethical Hacking in this Mastery course. Master the fundamentals of Cybersecurity.,3.69,3180
+c_1338,Content Marketing Advanced Course on FutureLearn,FutureLearn,False,29.37,https://futurelearn.com/course/c_1338,Learn Content Marketing in this Advanced course. Master the fundamentals of Marketing.,4.95,779
+c_1339,Python Advanced Course on edX,edX,False,100.16,https://edx.com/course/c_1339,Learn Python in this Advanced course. Master the fundamentals of Data Science.,4.45,1201
+c_1340,Firewalls Mastery Course on edX,edX,False,149.27,https://edx.com/course/c_1340,Learn Firewalls in this Mastery course. Master the fundamentals of Cybersecurity.,4.05,3943
+c_1341,UI/UX Bootcamp Course on edX,edX,True,0.0,https://edx.com/course/c_1341,Learn UI/UX in this Bootcamp course. Master the fundamentals of Design.,4.43,1591
+c_1342,Big Data Bootcamp Course on Udemy,Udemy,False,58.24,https://udemy.com/course/c_1342,Learn Big Data in this Bootcamp course. Master the fundamentals of Data Science.,3.76,3945
+c_1343,Full Stack Bootcamp Course on Coursera,Coursera,False,131.37,https://coursera.com/course/c_1343,Learn Full Stack in this Bootcamp course. Master the fundamentals of Web Development.,4.0,3001
+c_1344,AWS Beginner Course on FutureLearn,FutureLearn,False,25.75,https://futurelearn.com/course/c_1344,Learn AWS in this Beginner course. Master the fundamentals of Cloud Computing.,5.0,41
+c_1345,Social Media Intermediate Course on FutureLearn,FutureLearn,False,71.91,https://futurelearn.com/course/c_1345,Learn Social Media in this Intermediate course. Master the fundamentals of Marketing.,3.77,426
+c_1346,Finance Intermediate Course on Coursera,Coursera,False,180.93,https://coursera.com/course/c_1346,Learn Finance in this Intermediate course. Master the fundamentals of Business.,4.94,929
+c_1347,Prototyping Mastery Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1347,Learn Prototyping in this Mastery course. Master the fundamentals of Design.,4.54,582
+c_1348,Reinforcement Learning Advanced Course on FutureLearn,FutureLearn,False,163.24,https://futurelearn.com/course/c_1348,Learn Reinforcement Learning in this Advanced course. Master the fundamentals of Machine Learning.,4.35,4847
+c_1349,Terraform Bootcamp Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1349,Learn Terraform in this Bootcamp course. Master the fundamentals of Cloud Computing.,3.85,1051
+c_1350,Leadership Advanced Course on edX,edX,False,178.54,https://edx.com/course/c_1350,Learn Leadership in this Advanced course. Master the fundamentals of Business.,3.69,1768
+c_1351,Communication Mastery Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1351,Learn Communication in this Mastery course. Master the fundamentals of Business.,4.18,3364
+c_1352,TensorFlow Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1352,Learn TensorFlow in this Beginner course. Master the fundamentals of Machine Learning.,4.53,3254
+c_1353,Figma Beginner Course on Udemy,Udemy,False,79.28,https://udemy.com/course/c_1353,Learn Figma in this Beginner course. Master the fundamentals of Design.,3.58,3637
+c_1354,Prototyping Beginner Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1354,Learn Prototyping in this Beginner course. Master the fundamentals of Design.,3.6,4048
+c_1355,Big Data Intermediate Course on Udemy,Udemy,False,81.47,https://udemy.com/course/c_1355,Learn Big Data in this Intermediate course. Master the fundamentals of Data Science.,4.65,4426
+c_1356,TensorFlow Bootcamp Course on Udemy,Udemy,False,136.32,https://udemy.com/course/c_1356,Learn TensorFlow in this Bootcamp course. Master the fundamentals of Machine Learning.,4.33,986
+c_1357,Penetration Testing Bootcamp Course on Udemy,Udemy,False,185.56,https://udemy.com/course/c_1357,Learn Penetration Testing in this Bootcamp course. Master the fundamentals of Cybersecurity.,3.98,3238
+c_1358,Management Bootcamp Course on FutureLearn,FutureLearn,False,56.34,https://futurelearn.com/course/c_1358,Learn Management in this Bootcamp course. Master the fundamentals of Business.,4.59,1137
+c_1359,Linux Mastery Course on edX,edX,False,152.05,https://edx.com/course/c_1359,Learn Linux in this Mastery course. Master the fundamentals of Cybersecurity.,4.9,4876
+c_1360,CSS Beginner Course on edX,edX,False,184.86,https://edx.com/course/c_1360,Learn CSS in this Beginner course. Master the fundamentals of Web Development.,3.93,3642
+c_1361,Leadership Bootcamp Course on Coursera,Coursera,False,55.56,https://coursera.com/course/c_1361,Learn Leadership in this Bootcamp course. Master the fundamentals of Business.,3.89,4844
+c_1362,HTML Bootcamp Course on Udemy,Udemy,False,153.01,https://udemy.com/course/c_1362,Learn HTML in this Bootcamp course. Master the fundamentals of Web Development.,3.69,4907
+c_1363,SQL Bootcamp Course on FutureLearn,FutureLearn,False,130.77,https://futurelearn.com/course/c_1363,Learn SQL in this Bootcamp course. Master the fundamentals of Data Science.,4.56,2606
+c_1364,Big Data Intermediate Course on Coursera,Coursera,False,79.89,https://coursera.com/course/c_1364,Learn Big Data in this Intermediate course. Master the fundamentals of Data Science.,4.0,2278
+c_1365,Linux Intermediate Course on Udemy,Udemy,False,126.68,https://udemy.com/course/c_1365,Learn Linux in this Intermediate course. Master the fundamentals of Cybersecurity.,3.72,649
+c_1366,Docker Bootcamp Course on Udemy,Udemy,False,132.78,https://udemy.com/course/c_1366,Learn Docker in this Bootcamp course. Master the fundamentals of Cloud Computing.,4.32,3040
+c_1367,TensorFlow Advanced Course on FutureLearn,FutureLearn,False,52.38,https://futurelearn.com/course/c_1367,Learn TensorFlow in this Advanced course. Master the fundamentals of Machine Learning.,4.83,2945
+c_1368,Docker Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1368,Learn Docker in this Beginner course. Master the fundamentals of Cloud Computing.,4.95,4238
+c_1369,Content Marketing Advanced Course on Coursera,Coursera,False,111.17,https://coursera.com/course/c_1369,Learn Content Marketing in this Advanced course. Master the fundamentals of Marketing.,3.6,4652
+c_1370,SQL Beginner Course on Coursera,Coursera,False,47.42,https://coursera.com/course/c_1370,Learn SQL in this Beginner course. Master the fundamentals of Data Science.,4.53,4543
+c_1371,Social Media Intermediate Course on Udemy,Udemy,False,25.23,https://udemy.com/course/c_1371,Learn Social Media in this Intermediate course. Master the fundamentals of Marketing.,4.54,297
+c_1372,CSS Advanced Course on Coursera,Coursera,False,81.0,https://coursera.com/course/c_1372,Learn CSS in this Advanced course. Master the fundamentals of Web Development.,3.7,4297
+c_1373,Leadership Bootcamp Course on Udemy,Udemy,False,137.66,https://udemy.com/course/c_1373,Learn Leadership in this Bootcamp course. Master the fundamentals of Business.,4.25,4324
+c_1374,Computer Vision Advanced Course on FutureLearn,FutureLearn,False,28.87,https://futurelearn.com/course/c_1374,Learn Computer Vision in this Advanced course. Master the fundamentals of Machine Learning.,4.48,2971
+c_1375,Graphic Design Advanced Course on Coursera,Coursera,False,65.41,https://coursera.com/course/c_1375,Learn Graphic Design in this Advanced course. Master the fundamentals of Design.,4.79,2085
+c_1376,PyTorch Advanced Course on Udemy,Udemy,False,87.66,https://udemy.com/course/c_1376,Learn PyTorch in this Advanced course. Master the fundamentals of Machine Learning.,3.58,2026
+c_1377,Finance Bootcamp Course on FutureLearn,FutureLearn,False,199.89,https://futurelearn.com/course/c_1377,Learn Finance in this Bootcamp course. Master the fundamentals of Business.,4.8,2768
+c_1378,Big Data Intermediate Course on Coursera,Coursera,False,78.35,https://coursera.com/course/c_1378,Learn Big Data in this Intermediate course. Master the fundamentals of Data Science.,4.36,1537
+c_1379,Penetration Testing Advanced Course on edX,edX,False,34.29,https://edx.com/course/c_1379,Learn Penetration Testing in this Advanced course. Master the fundamentals of Cybersecurity.,4.11,589
+c_1380,Project Management Intermediate Course on edX,edX,True,0.0,https://edx.com/course/c_1380,Learn Project Management in this Intermediate course. Master the fundamentals of Business.,4.17,2515
+c_1381,Digital Marketing Intermediate Course on Coursera,Coursera,False,152.3,https://coursera.com/course/c_1381,Learn Digital Marketing in this Intermediate course. Master the fundamentals of Marketing.,4.51,1431
+c_1382,Cryptography Beginner Course on Coursera,Coursera,False,57.63,https://coursera.com/course/c_1382,Learn Cryptography in this Beginner course. Master the fundamentals of Cybersecurity.,3.79,222
+c_1383,Node.js Beginner Course on Coursera,Coursera,False,145.88,https://coursera.com/course/c_1383,Learn Node.js in this Beginner course. Master the fundamentals of Web Development.,4.35,401
+c_1384,Photoshop Bootcamp Course on edX,edX,True,0.0,https://edx.com/course/c_1384,Learn Photoshop in this Bootcamp course. Master the fundamentals of Design.,3.52,1490
+c_1385,Data Mining Advanced Course on edX,edX,False,53.15,https://edx.com/course/c_1385,Learn Data Mining in this Advanced course. Master the fundamentals of Data Science.,3.62,2560
+c_1386,Adobe XD Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1386,Learn Adobe XD in this Advanced course. Master the fundamentals of Design.,4.99,2505
+c_1387,Illustrator Intermediate Course on edX,edX,False,94.9,https://edx.com/course/c_1387,Learn Illustrator in this Intermediate course. Master the fundamentals of Design.,4.56,4742
+c_1388,Cryptography Bootcamp Course on FutureLearn,FutureLearn,False,124.43,https://futurelearn.com/course/c_1388,Learn Cryptography in this Bootcamp course. Master the fundamentals of Cybersecurity.,3.98,1526
+c_1389,Cyber Defense Intermediate Course on Udemy,Udemy,False,170.77,https://udemy.com/course/c_1389,Learn Cyber Defense in this Intermediate course. Master the fundamentals of Cybersecurity.,4.73,4906
+c_1390,Django Advanced Course on Coursera,Coursera,False,105.15,https://coursera.com/course/c_1390,Learn Django in this Advanced course. Master the fundamentals of Web Development.,3.55,1314
+c_1391,JavaScript Intermediate Course on FutureLearn,FutureLearn,False,161.72,https://futurelearn.com/course/c_1391,Learn JavaScript in this Intermediate course. Master the fundamentals of Web Development.,3.61,1328
+c_1392,Entrepreneurship Bootcamp Course on edX,edX,False,72.08,https://edx.com/course/c_1392,Learn Entrepreneurship in this Bootcamp course. Master the fundamentals of Business.,4.32,667
+c_1393,Pandas Advanced Course on edX,edX,False,134.41,https://edx.com/course/c_1393,Learn Pandas in this Advanced course. Master the fundamentals of Data Science.,3.63,1154
+c_1394,Python Intermediate Course on Udemy,Udemy,False,190.97,https://udemy.com/course/c_1394,Learn Python in this Intermediate course. Master the fundamentals of Data Science.,4.01,1122
+c_1395,Graphic Design Intermediate Course on FutureLearn,FutureLearn,False,164.17,https://futurelearn.com/course/c_1395,Learn Graphic Design in this Intermediate course. Master the fundamentals of Design.,4.04,1667
+c_1396,Vue.js Mastery Course on Coursera,Coursera,False,14.28,https://coursera.com/course/c_1396,Learn Vue.js in this Mastery course. Master the fundamentals of Web Development.,3.9,2572
+c_1397,PyTorch Beginner Course on edX,edX,False,23.58,https://edx.com/course/c_1397,Learn PyTorch in this Beginner course. Master the fundamentals of Machine Learning.,3.53,2911
+c_1398,Figma Mastery Course on edX,edX,True,0.0,https://edx.com/course/c_1398,Learn Figma in this Mastery course. Master the fundamentals of Design.,4.82,1055
+c_1399,Adobe XD Mastery Course on Udemy,Udemy,False,20.73,https://udemy.com/course/c_1399,Learn Adobe XD in this Mastery course. Master the fundamentals of Design.,3.56,3575
+c_1400,Statistics Bootcamp Course on FutureLearn,FutureLearn,False,58.17,https://futurelearn.com/course/c_1400,Learn Statistics in this Bootcamp course. Master the fundamentals of Data Science.,4.01,338
+c_1401,Terraform Beginner Course on Udemy,Udemy,False,65.77,https://udemy.com/course/c_1401,Learn Terraform in this Beginner course. Master the fundamentals of Cloud Computing.,4.74,210
+c_1402,Entrepreneurship Beginner Course on Udemy,Udemy,False,95.77,https://udemy.com/course/c_1402,Learn Entrepreneurship in this Beginner course. Master the fundamentals of Business.,3.82,4023
+c_1403,Social Media Bootcamp Course on FutureLearn,FutureLearn,False,105.74,https://futurelearn.com/course/c_1403,Learn Social Media in this Bootcamp course. Master the fundamentals of Marketing.,4.28,4505
+c_1404,Microservices Intermediate Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1404,Learn Microservices in this Intermediate course. Master the fundamentals of Cloud Computing.,4.56,1813
+c_1405,Terraform Mastery Course on edX,edX,False,85.56,https://edx.com/course/c_1405,Learn Terraform in this Mastery course. Master the fundamentals of Cloud Computing.,4.47,1395
+c_1406,Leadership Beginner Course on FutureLearn,FutureLearn,False,31.79,https://futurelearn.com/course/c_1406,Learn Leadership in this Beginner course. Master the fundamentals of Business.,4.18,3478
+c_1407,Communication Beginner Course on Udemy,Udemy,False,181.65,https://udemy.com/course/c_1407,Learn Communication in this Beginner course. Master the fundamentals of Business.,4.98,3376
+c_1408,Entrepreneurship Bootcamp Course on edX,edX,False,41.45,https://edx.com/course/c_1408,Learn Entrepreneurship in this Bootcamp course. Master the fundamentals of Business.,4.38,1693
+c_1409,Entrepreneurship Intermediate Course on Coursera,Coursera,False,107.82,https://coursera.com/course/c_1409,Learn Entrepreneurship in this Intermediate course. Master the fundamentals of Business.,4.19,1303
+c_1410,Photoshop Advanced Course on edX,edX,False,153.32,https://edx.com/course/c_1410,Learn Photoshop in this Advanced course. Master the fundamentals of Design.,4.69,3473
+c_1411,Cyber Defense Advanced Course on Coursera,Coursera,False,80.25,https://coursera.com/course/c_1411,Learn Cyber Defense in this Advanced course. Master the fundamentals of Cybersecurity.,3.84,2925
+c_1412,Adobe XD Advanced Course on edX,edX,False,134.84,https://edx.com/course/c_1412,Learn Adobe XD in this Advanced course. Master the fundamentals of Design.,3.75,4290
+c_1413,Entrepreneurship Advanced Course on edX,edX,False,182.3,https://edx.com/course/c_1413,Learn Entrepreneurship in this Advanced course. Master the fundamentals of Business.,4.19,3683
+c_1414,Kubernetes Advanced Course on Coursera,Coursera,False,55.91,https://coursera.com/course/c_1414,Learn Kubernetes in this Advanced course. Master the fundamentals of Cloud Computing.,3.68,4366
+c_1415,Deep Learning Bootcamp Course on FutureLearn,FutureLearn,False,165.21,https://futurelearn.com/course/c_1415,Learn Deep Learning in this Bootcamp course. Master the fundamentals of Machine Learning.,4.25,4006
+c_1416,Strategy Mastery Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1416,Learn Strategy in this Mastery course. Master the fundamentals of Business.,4.23,954
+c_1417,Artificial Intelligence Bootcamp Course on FutureLearn,FutureLearn,False,111.12,https://futurelearn.com/course/c_1417,Learn Artificial Intelligence in this Bootcamp course. Master the fundamentals of Machine Learning.,4.19,1011
+c_1418,CSS Bootcamp Course on Udemy,Udemy,False,133.39,https://udemy.com/course/c_1418,Learn CSS in this Bootcamp course. Master the fundamentals of Web Development.,4.28,3062
+c_1419,Management Advanced Course on FutureLearn,FutureLearn,False,46.88,https://futurelearn.com/course/c_1419,Learn Management in this Advanced course. Master the fundamentals of Business.,4.55,942
+c_1420,Linux Intermediate Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1420,Learn Linux in this Intermediate course. Master the fundamentals of Cybersecurity.,4.69,3296
+c_1421,CSS Beginner Course on edX,edX,True,0.0,https://edx.com/course/c_1421,Learn CSS in this Beginner course. Master the fundamentals of Web Development.,4.94,1251
+c_1422,Microservices Bootcamp Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1422,Learn Microservices in this Bootcamp course. Master the fundamentals of Cloud Computing.,4.8,4272
+c_1423,Copywriting Intermediate Course on edX,edX,False,181.78,https://edx.com/course/c_1423,Learn Copywriting in this Intermediate course. Master the fundamentals of Marketing.,3.91,3415
+c_1424,Social Media Beginner Course on Udemy,Udemy,False,179.85,https://udemy.com/course/c_1424,Learn Social Media in this Beginner course. Master the fundamentals of Marketing.,4.51,3369
+c_1425,Reinforcement Learning Bootcamp Course on edX,edX,False,100.55,https://edx.com/course/c_1425,Learn Reinforcement Learning in this Bootcamp course. Master the fundamentals of Machine Learning.,4.27,260
+c_1426,Content Marketing Bootcamp Course on Udemy,Udemy,False,174.44,https://udemy.com/course/c_1426,Learn Content Marketing in this Bootcamp course. Master the fundamentals of Marketing.,3.65,254
+c_1427,NLP Intermediate Course on Udemy,Udemy,False,53.67,https://udemy.com/course/c_1427,Learn NLP in this Intermediate course. Master the fundamentals of Machine Learning.,4.19,4613
+c_1428,Microservices Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1428,Learn Microservices in this Beginner course. Master the fundamentals of Cloud Computing.,4.5,2610
+c_1429,CSS Mastery Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1429,Learn CSS in this Mastery course. Master the fundamentals of Web Development.,4.67,3805
+c_1430,Pandas Intermediate Course on edX,edX,True,0.0,https://edx.com/course/c_1430,Learn Pandas in this Intermediate course. Master the fundamentals of Data Science.,4.55,1980
+c_1431,Big Data Intermediate Course on Udemy,Udemy,False,148.33,https://udemy.com/course/c_1431,Learn Big Data in this Intermediate course. Master the fundamentals of Data Science.,3.61,4770
+c_1432,Network Security Mastery Course on Coursera,Coursera,False,13.36,https://coursera.com/course/c_1432,Learn Network Security in this Mastery course. Master the fundamentals of Cybersecurity.,4.2,1351
+c_1433,Social Media Advanced Course on Udemy,Udemy,False,94.07,https://udemy.com/course/c_1433,Learn Social Media in this Advanced course. Master the fundamentals of Marketing.,4.72,2216
+c_1434,Django Beginner Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1434,Learn Django in this Beginner course. Master the fundamentals of Web Development.,3.71,142
+c_1435,Google Analytics Bootcamp Course on Udemy,Udemy,False,156.33,https://udemy.com/course/c_1435,Learn Google Analytics in this Bootcamp course. Master the fundamentals of Marketing.,3.65,1582
+c_1436,Adobe XD Advanced Course on edX,edX,False,160.29,https://edx.com/course/c_1436,Learn Adobe XD in this Advanced course. Master the fundamentals of Design.,4.11,2519
+c_1437,PyTorch Intermediate Course on FutureLearn,FutureLearn,False,93.31,https://futurelearn.com/course/c_1437,Learn PyTorch in this Intermediate course. Master the fundamentals of Machine Learning.,4.34,2159
+c_1438,NumPy Beginner Course on FutureLearn,FutureLearn,False,78.96,https://futurelearn.com/course/c_1438,Learn NumPy in this Beginner course. Master the fundamentals of Data Science.,4.17,3236
+c_1439,HTML Advanced Course on edX,edX,True,0.0,https://edx.com/course/c_1439,Learn HTML in this Advanced course. Master the fundamentals of Web Development.,4.19,2544
+c_1440,Adobe XD Mastery Course on edX,edX,False,176.64,https://edx.com/course/c_1440,Learn Adobe XD in this Mastery course. Master the fundamentals of Design.,3.76,3445
+c_1441,Illustrator Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1441,Learn Illustrator in this Intermediate course. Master the fundamentals of Design.,4.43,4367
+c_1442,SQL Beginner Course on edX,edX,False,148.19,https://edx.com/course/c_1442,Learn SQL in this Beginner course. Master the fundamentals of Data Science.,4.13,676
+c_1443,Copywriting Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1443,Learn Copywriting in this Beginner course. Master the fundamentals of Marketing.,4.92,1527
+c_1444,Prototyping Intermediate Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1444,Learn Prototyping in this Intermediate course. Master the fundamentals of Design.,3.69,3003
+c_1445,Artificial Intelligence Beginner Course on FutureLearn,FutureLearn,False,51.49,https://futurelearn.com/course/c_1445,Learn Artificial Intelligence in this Beginner course. Master the fundamentals of Machine Learning.,3.56,4647
+c_1446,Cyber Defense Advanced Course on edX,edX,True,0.0,https://edx.com/course/c_1446,Learn Cyber Defense in this Advanced course. Master the fundamentals of Cybersecurity.,4.4,2686
+c_1447,Cryptography Intermediate Course on FutureLearn,FutureLearn,False,57.22,https://futurelearn.com/course/c_1447,Learn Cryptography in this Intermediate course. Master the fundamentals of Cybersecurity.,3.6,3867
+c_1448,React Mastery Course on Coursera,Coursera,False,156.42,https://coursera.com/course/c_1448,Learn React in this Mastery course. Master the fundamentals of Web Development.,4.5,1135
+c_1449,Ethical Hacking Advanced Course on FutureLearn,FutureLearn,False,179.73,https://futurelearn.com/course/c_1449,Learn Ethical Hacking in this Advanced course. Master the fundamentals of Cybersecurity.,4.18,4953
+c_1450,Data Visualization Advanced Course on FutureLearn,FutureLearn,False,49.27,https://futurelearn.com/course/c_1450,Learn Data Visualization in this Advanced course. Master the fundamentals of Data Science.,4.47,3337
+c_1451,HTML Mastery Course on Coursera,Coursera,False,138.82,https://coursera.com/course/c_1451,Learn HTML in this Mastery course. Master the fundamentals of Web Development.,4.95,4809
+c_1452,JavaScript Mastery Course on edX,edX,False,94.33,https://edx.com/course/c_1452,Learn JavaScript in this Mastery course. Master the fundamentals of Web Development.,4.21,3467
+c_1453,TypeScript Advanced Course on FutureLearn,FutureLearn,False,118.61,https://futurelearn.com/course/c_1453,Learn TypeScript in this Advanced course. Master the fundamentals of Web Development.,3.66,2060
+c_1454,Finance Mastery Course on Coursera,Coursera,False,21.94,https://coursera.com/course/c_1454,Learn Finance in this Mastery course. Master the fundamentals of Business.,3.85,701
+c_1455,Leadership Advanced Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1455,Learn Leadership in this Advanced course. Master the fundamentals of Business.,4.27,2616
+c_1456,TensorFlow Advanced Course on Udemy,Udemy,False,65.11,https://udemy.com/course/c_1456,Learn TensorFlow in this Advanced course. Master the fundamentals of Machine Learning.,4.64,2888
+c_1457,PyTorch Intermediate Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1457,Learn PyTorch in this Intermediate course. Master the fundamentals of Machine Learning.,3.76,1122
+c_1458,Strategy Advanced Course on edX,edX,False,141.0,https://edx.com/course/c_1458,Learn Strategy in this Advanced course. Master the fundamentals of Business.,3.86,2733
+c_1459,UI/UX Advanced Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1459,Learn UI/UX in this Advanced course. Master the fundamentals of Design.,4.9,1345
+c_1460,Copywriting Bootcamp Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1460,Learn Copywriting in this Bootcamp course. Master the fundamentals of Marketing.,4.6,3019
+c_1461,Network Security Intermediate Course on edX,edX,False,86.55,https://edx.com/course/c_1461,Learn Network Security in this Intermediate course. Master the fundamentals of Cybersecurity.,4.55,4256
+c_1462,Project Management Advanced Course on Coursera,Coursera,False,112.08,https://coursera.com/course/c_1462,Learn Project Management in this Advanced course. Master the fundamentals of Business.,4.91,1618
+c_1463,JavaScript Beginner Course on FutureLearn,FutureLearn,False,59.2,https://futurelearn.com/course/c_1463,Learn JavaScript in this Beginner course. Master the fundamentals of Web Development.,3.88,3951
+c_1464,NumPy Advanced Course on edX,edX,False,124.64,https://edx.com/course/c_1464,Learn NumPy in this Advanced course. Master the fundamentals of Data Science.,3.66,1355
+c_1465,Python Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1465,Learn Python in this Advanced course. Master the fundamentals of Data Science.,3.59,1582
+c_1466,TypeScript Beginner Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1466,Learn TypeScript in this Beginner course. Master the fundamentals of Web Development.,3.6,329
+c_1467,Entrepreneurship Beginner Course on Coursera,Coursera,False,165.87,https://coursera.com/course/c_1467,Learn Entrepreneurship in this Beginner course. Master the fundamentals of Business.,3.62,2940
+c_1468,React Intermediate Course on Udemy,Udemy,False,42.86,https://udemy.com/course/c_1468,Learn React in this Intermediate course. Master the fundamentals of Web Development.,3.59,3547
+c_1469,JavaScript Mastery Course on FutureLearn,FutureLearn,False,168.13,https://futurelearn.com/course/c_1469,Learn JavaScript in this Mastery course. Master the fundamentals of Web Development.,3.55,668
+c_1470,Artificial Intelligence Bootcamp Course on FutureLearn,FutureLearn,False,55.33,https://futurelearn.com/course/c_1470,Learn Artificial Intelligence in this Bootcamp course. Master the fundamentals of Machine Learning.,3.55,3440
+c_1471,JavaScript Intermediate Course on edX,edX,False,96.43,https://edx.com/course/c_1471,Learn JavaScript in this Intermediate course. Master the fundamentals of Web Development.,3.87,3697
+c_1472,Google Cloud Beginner Course on FutureLearn,FutureLearn,False,21.03,https://futurelearn.com/course/c_1472,Learn Google Cloud in this Beginner course. Master the fundamentals of Cloud Computing.,4.38,397
+c_1473,HTML Mastery Course on FutureLearn,FutureLearn,False,171.96,https://futurelearn.com/course/c_1473,Learn HTML in this Mastery course. Master the fundamentals of Web Development.,4.98,2717
+c_1474,Linux Advanced Course on Coursera,Coursera,False,76.0,https://coursera.com/course/c_1474,Learn Linux in this Advanced course. Master the fundamentals of Cybersecurity.,4.11,2188
+c_1475,Entrepreneurship Bootcamp Course on FutureLearn,FutureLearn,False,198.78,https://futurelearn.com/course/c_1475,Learn Entrepreneurship in this Bootcamp course. Master the fundamentals of Business.,3.87,817
+c_1476,Entrepreneurship Mastery Course on edX,edX,False,36.44,https://edx.com/course/c_1476,Learn Entrepreneurship in this Mastery course. Master the fundamentals of Business.,4.9,3246
+c_1477,Branding Intermediate Course on Udemy,Udemy,False,95.85,https://udemy.com/course/c_1477,Learn Branding in this Intermediate course. Master the fundamentals of Marketing.,4.65,2453
+c_1478,Copywriting Beginner Course on FutureLearn,FutureLearn,False,116.39,https://futurelearn.com/course/c_1478,Learn Copywriting in this Beginner course. Master the fundamentals of Marketing.,4.58,3210
+c_1479,Branding Bootcamp Course on Udemy,Udemy,False,162.85,https://udemy.com/course/c_1479,Learn Branding in this Bootcamp course. Master the fundamentals of Marketing.,4.01,1076
+c_1480,Python Bootcamp Course on Coursera,Coursera,False,148.41,https://coursera.com/course/c_1480,Learn Python in this Bootcamp course. Master the fundamentals of Data Science.,4.8,615
+c_1481,Pandas Bootcamp Course on edX,edX,False,164.95,https://edx.com/course/c_1481,Learn Pandas in this Bootcamp course. Master the fundamentals of Data Science.,3.66,3043
+c_1482,Strategy Mastery Course on Udemy,Udemy,False,144.82,https://udemy.com/course/c_1482,Learn Strategy in this Mastery course. Master the fundamentals of Business.,3.99,845
+c_1483,Google Analytics Beginner Course on Udemy,Udemy,False,164.62,https://udemy.com/course/c_1483,Learn Google Analytics in this Beginner course. Master the fundamentals of Marketing.,4.95,4465
+c_1484,Vue.js Bootcamp Course on Udemy,Udemy,False,65.17,https://udemy.com/course/c_1484,Learn Vue.js in this Bootcamp course. Master the fundamentals of Web Development.,3.87,4435
+c_1485,Copywriting Bootcamp Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1485,Learn Copywriting in this Bootcamp course. Master the fundamentals of Marketing.,3.57,50
+c_1486,UI/UX Intermediate Course on Coursera,Coursera,False,26.45,https://coursera.com/course/c_1486,Learn UI/UX in this Intermediate course. Master the fundamentals of Design.,4.59,1442
+c_1487,Adobe XD Bootcamp Course on edX,edX,False,199.75,https://edx.com/course/c_1487,Learn Adobe XD in this Bootcamp course. Master the fundamentals of Design.,4.41,2656
+c_1488,Network Security Beginner Course on FutureLearn,FutureLearn,False,124.87,https://futurelearn.com/course/c_1488,Learn Network Security in this Beginner course. Master the fundamentals of Cybersecurity.,3.72,1667
+c_1489,DevOps Advanced Course on edX,edX,False,81.08,https://edx.com/course/c_1489,Learn DevOps in this Advanced course. Master the fundamentals of Cloud Computing.,3.61,1824
+c_1490,Digital Marketing Beginner Course on Udemy,Udemy,False,110.73,https://udemy.com/course/c_1490,Learn Digital Marketing in this Beginner course. Master the fundamentals of Marketing.,3.91,2521
+c_1491,Scikit-Learn Intermediate Course on edX,edX,False,40.44,https://edx.com/course/c_1491,Learn Scikit-Learn in this Intermediate course. Master the fundamentals of Machine Learning.,4.52,1219
+c_1492,Management Mastery Course on Udemy,Udemy,False,185.43,https://udemy.com/course/c_1492,Learn Management in this Mastery course. Master the fundamentals of Business.,3.9,1627
+c_1493,Data Mining Advanced Course on FutureLearn,FutureLearn,False,14.52,https://futurelearn.com/course/c_1493,Learn Data Mining in this Advanced course. Master the fundamentals of Data Science.,4.36,3169
+c_1494,Firewalls Beginner Course on FutureLearn,FutureLearn,False,87.66,https://futurelearn.com/course/c_1494,Learn Firewalls in this Beginner course. Master the fundamentals of Cybersecurity.,3.92,2381
+c_1495,Photoshop Bootcamp Course on Udemy,Udemy,False,79.27,https://udemy.com/course/c_1495,Learn Photoshop in this Bootcamp course. Master the fundamentals of Design.,3.87,3968
+c_1496,SQL Beginner Course on Udemy,Udemy,False,128.99,https://udemy.com/course/c_1496,Learn SQL in this Beginner course. Master the fundamentals of Data Science.,3.57,4356
+c_1497,Pandas Bootcamp Course on Coursera,Coursera,False,49.66,https://coursera.com/course/c_1497,Learn Pandas in this Bootcamp course. Master the fundamentals of Data Science.,4.11,1110
+c_1498,Terraform Bootcamp Course on Udemy,Udemy,False,192.42,https://udemy.com/course/c_1498,Learn Terraform in this Bootcamp course. Master the fundamentals of Cloud Computing.,3.52,3289
+c_1499,Graphic Design Beginner Course on edX,edX,False,74.43,https://edx.com/course/c_1499,Learn Graphic Design in this Beginner course. Master the fundamentals of Design.,4.33,87
+c_1500,Illustrator Beginner Course on Coursera,Coursera,False,55.4,https://coursera.com/course/c_1500,Learn Illustrator in this Beginner course. Master the fundamentals of Design.,4.89,1840
+c_1501,Google Cloud Beginner Course on FutureLearn,FutureLearn,False,152.41,https://futurelearn.com/course/c_1501,Learn Google Cloud in this Beginner course. Master the fundamentals of Cloud Computing.,3.67,957
+c_1502,Kubernetes Intermediate Course on Coursera,Coursera,False,51.99,https://coursera.com/course/c_1502,Learn Kubernetes in this Intermediate course. Master the fundamentals of Cloud Computing.,4.48,2633
+c_1503,Illustrator Bootcamp Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1503,Learn Illustrator in this Bootcamp course. Master the fundamentals of Design.,4.06,4151
+c_1504,SQL Mastery Course on FutureLearn,FutureLearn,False,10.69,https://futurelearn.com/course/c_1504,Learn SQL in this Mastery course. Master the fundamentals of Data Science.,4.37,4046
+c_1505,Python Intermediate Course on FutureLearn,FutureLearn,False,101.23,https://futurelearn.com/course/c_1505,Learn Python in this Intermediate course. Master the fundamentals of Machine Learning.,4.61,2497
+c_1506,Microservices Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1506,Learn Microservices in this Advanced course. Master the fundamentals of Cloud Computing.,3.67,2144
+c_1507,Firewalls Beginner Course on Coursera,Coursera,False,35.54,https://coursera.com/course/c_1507,Learn Firewalls in this Beginner course. Master the fundamentals of Cybersecurity.,4.8,4806
+c_1508,Social Media Advanced Course on Coursera,Coursera,False,111.47,https://coursera.com/course/c_1508,Learn Social Media in this Advanced course. Master the fundamentals of Marketing.,3.78,4143
+c_1509,Google Analytics Advanced Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1509,Learn Google Analytics in this Advanced course. Master the fundamentals of Marketing.,4.39,2122
+c_1510,Kubernetes Intermediate Course on Coursera,Coursera,False,126.16,https://coursera.com/course/c_1510,Learn Kubernetes in this Intermediate course. Master the fundamentals of Cloud Computing.,3.89,3784
+c_1511,Statistics Bootcamp Course on Udemy,Udemy,False,159.37,https://udemy.com/course/c_1511,Learn Statistics in this Bootcamp course. Master the fundamentals of Data Science.,3.9,1323
+c_1512,Communication Intermediate Course on edX,edX,False,140.63,https://edx.com/course/c_1512,Learn Communication in this Intermediate course. Master the fundamentals of Business.,3.96,3363
+c_1513,Copywriting Intermediate Course on FutureLearn,FutureLearn,False,101.61,https://futurelearn.com/course/c_1513,Learn Copywriting in this Intermediate course. Master the fundamentals of Marketing.,4.58,2723
+c_1514,Prototyping Mastery Course on edX,edX,True,0.0,https://edx.com/course/c_1514,Learn Prototyping in this Mastery course. Master the fundamentals of Design.,4.29,4442
+c_1515,Django Beginner Course on edX,edX,False,111.81,https://edx.com/course/c_1515,Learn Django in this Beginner course. Master the fundamentals of Web Development.,4.38,1024
+c_1516,Adobe XD Advanced Course on FutureLearn,FutureLearn,False,84.66,https://futurelearn.com/course/c_1516,Learn Adobe XD in this Advanced course. Master the fundamentals of Design.,4.72,451
+c_1517,Prototyping Intermediate Course on Coursera,Coursera,False,193.55,https://coursera.com/course/c_1517,Learn Prototyping in this Intermediate course. Master the fundamentals of Design.,4.87,3504
+c_1518,Docker Beginner Course on edX,edX,False,137.62,https://edx.com/course/c_1518,Learn Docker in this Beginner course. Master the fundamentals of Cloud Computing.,4.9,2132
+c_1519,Python Beginner Course on FutureLearn,FutureLearn,False,14.26,https://futurelearn.com/course/c_1519,Learn Python in this Beginner course. Master the fundamentals of Data Science.,3.95,1744
+c_1520,Prototyping Advanced Course on edX,edX,True,0.0,https://edx.com/course/c_1520,Learn Prototyping in this Advanced course. Master the fundamentals of Design.,4.48,106
+c_1521,Digital Marketing Mastery Course on edX,edX,False,151.88,https://edx.com/course/c_1521,Learn Digital Marketing in this Mastery course. Master the fundamentals of Marketing.,4.32,1316
+c_1522,Graphic Design Mastery Course on edX,edX,False,66.96,https://edx.com/course/c_1522,Learn Graphic Design in this Mastery course. Master the fundamentals of Design.,4.88,1232
+c_1523,Google Analytics Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1523,Learn Google Analytics in this Advanced course. Master the fundamentals of Marketing.,4.55,1146
+c_1524,SQL Advanced Course on Coursera,Coursera,True,0.0,https://coursera.com/course/c_1524,Learn SQL in this Advanced course. Master the fundamentals of Data Science.,4.44,1794
+c_1525,Python Intermediate Course on FutureLearn,FutureLearn,False,17.04,https://futurelearn.com/course/c_1525,Learn Python in this Intermediate course. Master the fundamentals of Machine Learning.,4.82,2664
+c_1526,Finance Bootcamp Course on Udemy,Udemy,True,0.0,https://udemy.com/course/c_1526,Learn Finance in this Bootcamp course. Master the fundamentals of Business.,4.9,4844
+c_1527,Ethical Hacking Mastery Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1527,Learn Ethical Hacking in this Mastery course. Master the fundamentals of Cybersecurity.,4.45,1040
+c_1528,SQL Advanced Course on edX,edX,False,135.77,https://edx.com/course/c_1528,Learn SQL in this Advanced course. Master the fundamentals of Data Science.,4.12,3755
+c_1529,SQL Intermediate Course on Udemy,Udemy,False,109.32,https://udemy.com/course/c_1529,Learn SQL in this Intermediate course. Master the fundamentals of Data Science.,4.8,70
+c_1530,AWS Beginner Course on Udemy,Udemy,False,143.76,https://udemy.com/course/c_1530,Learn AWS in this Beginner course. Master the fundamentals of Cloud Computing.,4.54,1368
+c_1531,Prototyping Intermediate Course on FutureLearn,FutureLearn,False,184.73,https://futurelearn.com/course/c_1531,Learn Prototyping in this Intermediate course. Master the fundamentals of Design.,4.9,2395
+c_1532,Graphic Design Mastery Course on edX,edX,False,183.57,https://edx.com/course/c_1532,Learn Graphic Design in this Mastery course. Master the fundamentals of Design.,4.74,3125
+c_1533,Entrepreneurship Mastery Course on FutureLearn,FutureLearn,False,195.74,https://futurelearn.com/course/c_1533,Learn Entrepreneurship in this Mastery course. Master the fundamentals of Business.,4.46,4151
+c_1534,Terraform Bootcamp Course on Coursera,Coursera,False,84.38,https://coursera.com/course/c_1534,Learn Terraform in this Bootcamp course. Master the fundamentals of Cloud Computing.,3.93,4408
+c_1535,Firewalls Advanced Course on Coursera,Coursera,False,127.67,https://coursera.com/course/c_1535,Learn Firewalls in this Advanced course. Master the fundamentals of Cybersecurity.,4.64,4591
+c_1536,Finance Intermediate Course on edX,edX,False,72.68,https://edx.com/course/c_1536,Learn Finance in this Intermediate course. Master the fundamentals of Business.,4.9,221
+c_1537,PyTorch Intermediate Course on FutureLearn,FutureLearn,False,172.71,https://futurelearn.com/course/c_1537,Learn PyTorch in this Intermediate course. Master the fundamentals of Machine Learning.,4.66,3750
+c_1538,SEO Beginner Course on Udemy,Udemy,False,13.0,https://udemy.com/course/c_1538,Learn SEO in this Beginner course. Master the fundamentals of Marketing.,4.45,47
+c_1539,Big Data Advanced Course on Coursera,Coursera,False,106.94,https://coursera.com/course/c_1539,Learn Big Data in this Advanced course. Master the fundamentals of Data Science.,4.25,1514
+c_1540,Figma Intermediate Course on Coursera,Coursera,False,75.91,https://coursera.com/course/c_1540,Learn Figma in this Intermediate course. Master the fundamentals of Design.,4.92,3074
+c_1541,Terraform Advanced Course on FutureLearn,FutureLearn,False,46.57,https://futurelearn.com/course/c_1541,Learn Terraform in this Advanced course. Master the fundamentals of Cloud Computing.,4.03,2878
+c_1542,Python Intermediate Course on FutureLearn,FutureLearn,False,185.65,https://futurelearn.com/course/c_1542,Learn Python in this Intermediate course. Master the fundamentals of Data Science.,4.57,1561
+c_1543,Social Media Beginner Course on Udemy,Udemy,False,140.13,https://udemy.com/course/c_1543,Learn Social Media in this Beginner course. Master the fundamentals of Marketing.,4.63,2241
+c_1544,Firewalls Beginner Course on edX,edX,False,99.49,https://edx.com/course/c_1544,Learn Firewalls in this Beginner course. Master the fundamentals of Cybersecurity.,3.58,2304
+c_1545,Google Cloud Bootcamp Course on Coursera,Coursera,False,137.33,https://coursera.com/course/c_1545,Learn Google Cloud in this Bootcamp course. Master the fundamentals of Cloud Computing.,4.02,2958
+c_1546,Artificial Intelligence Mastery Course on Udemy,Udemy,False,92.37,https://udemy.com/course/c_1546,Learn Artificial Intelligence in this Mastery course. Master the fundamentals of Machine Learning.,4.38,2145
+c_1547,Branding Beginner Course on FutureLearn,FutureLearn,True,0.0,https://futurelearn.com/course/c_1547,Learn Branding in this Beginner course. Master the fundamentals of Marketing.,3.83,379
+c_1548,Penetration Testing Beginner Course on FutureLearn,FutureLearn,False,150.19,https://futurelearn.com/course/c_1548,Learn Penetration Testing in this Beginner course. Master the fundamentals of Cybersecurity.,3.71,2167
+c_1549,UI/UX Advanced Course on Udemy,Udemy,False,59.93,https://udemy.com/course/c_1549,Learn UI/UX in this Advanced course. Master the fundamentals of Design.,4.32,4498

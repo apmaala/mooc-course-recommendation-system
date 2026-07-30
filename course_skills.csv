@@ -1,0 +1,1450 @@
+courseId,skill_name
+c_1000,PyTorch
+c_1000,Python
+c_1000,Deep Learning
+c_1000,TensorFlow
+c_1001,Digital Marketing
+c_1001,SEO
+c_1001,Copywriting
+c_1002,NumPy
+c_1003,Figma
+c_1003,Photoshop
+c_1004,Strategy
+c_1004,Finance
+c_1004,Management
+c_1004,Communication
+c_1005,Copywriting
+c_1006,DevOps
+c_1006,Kubernetes
+c_1006,Google Cloud
+c_1006,Microservices
+c_1007,CSS
+c_1007,Django
+c_1007,HTML
+c_1007,Vue.js
+c_1008,Statistics
+c_1009,SQL
+c_1009,Data Visualization
+c_1009,Pandas
+c_1010,NumPy
+c_1010,Python
+c_1010,Statistics
+c_1010,Data Visualization
+c_1011,Firewalls
+c_1012,UI/UX
+c_1013,SQL
+c_1013,NumPy
+c_1013,Statistics
+c_1013,Data Visualization
+c_1014,Prototyping
+c_1015,Strategy
+c_1015,Management
+c_1016,Microservices
+c_1016,Kubernetes
+c_1016,Google Cloud
+c_1016,DevOps
+c_1017,Google Analytics
+c_1017,Branding
+c_1017,Copywriting
+c_1018,Linux
+c_1018,Ethical Hacking
+c_1018,Network Security
+c_1018,Penetration Testing
+c_1019,Full Stack
+c_1019,Vue.js
+c_1019,TypeScript
+c_1020,Python
+c_1020,NLP
+c_1020,PyTorch
+c_1020,Deep Learning
+c_1021,Illustrator
+c_1022,TensorFlow
+c_1022,Artificial Intelligence
+c_1022,Computer Vision
+c_1023,Copywriting
+c_1023,Digital Marketing
+c_1023,Google Analytics
+c_1023,SEO
+c_1024,Content Marketing
+c_1024,Google Analytics
+c_1024,Branding
+c_1024,Digital Marketing
+c_1025,Project Management
+c_1025,Communication
+c_1025,Entrepreneurship
+c_1025,Strategy
+c_1026,SEO
+c_1026,Google Analytics
+c_1027,Digital Marketing
+c_1027,Social Media
+c_1027,Branding
+c_1028,Node.js
+c_1028,Vue.js
+c_1028,Full Stack
+c_1028,Django
+c_1029,Python
+c_1029,PyTorch
+c_1030,Reinforcement Learning
+c_1030,Artificial Intelligence
+c_1030,PyTorch
+c_1030,Python
+c_1031,Entrepreneurship
+c_1031,Communication
+c_1031,Management
+c_1032,Firewalls
+c_1032,Cyber Defense
+c_1032,Penetration Testing
+c_1032,Ethical Hacking
+c_1033,Leadership
+c_1033,Project Management
+c_1033,Entrepreneurship
+c_1033,Finance
+c_1034,Cyber Defense
+c_1034,Penetration Testing
+c_1034,Firewalls
+c_1035,Penetration Testing
+c_1035,Cyber Defense
+c_1035,Cryptography
+c_1035,Network Security
+c_1036,Adobe XD
+c_1036,Prototyping
+c_1036,Figma
+c_1036,Illustrator
+c_1037,UI/UX
+c_1037,Prototyping
+c_1037,Illustrator
+c_1037,Adobe XD
+c_1038,Cyber Defense
+c_1039,Finance
+c_1039,Strategy
+c_1039,Management
+c_1039,Entrepreneurship
+c_1040,Kubernetes
+c_1040,Azure
+c_1040,AWS
+c_1041,PyTorch
+c_1042,Linux
+c_1043,Figma
+c_1043,UI/UX
+c_1043,Illustrator
+c_1044,Management
+c_1044,Finance
+c_1044,Entrepreneurship
+c_1045,Data Visualization
+c_1045,SQL
+c_1046,Artificial Intelligence
+c_1047,Cryptography
+c_1047,Ethical Hacking
+c_1047,Penetration Testing
+c_1047,Network Security
+c_1048,Python
+c_1048,SQL
+c_1048,Data Mining
+c_1049,Network Security
+c_1050,Communication
+c_1051,Project Management
+c_1052,PyTorch
+c_1052,NLP
+c_1052,Scikit-Learn
+c_1053,Figma
+c_1053,Prototyping
+c_1053,UI/UX
+c_1054,Copywriting
+c_1055,Strategy
+c_1055,Project Management
+c_1056,UI/UX
+c_1056,Graphic Design
+c_1056,Adobe XD
+c_1056,Prototyping
+c_1057,Scikit-Learn
+c_1057,NLP
+c_1058,NumPy
+c_1059,Google Analytics
+c_1059,SEO
+c_1059,Digital Marketing
+c_1059,Content Marketing
+c_1060,Management
+c_1060,Entrepreneurship
+c_1061,Google Cloud
+c_1061,AWS
+c_1061,DevOps
+c_1062,Content Marketing
+c_1062,Digital Marketing
+c_1062,Social Media
+c_1062,Copywriting
+c_1063,Entrepreneurship
+c_1064,Social Media
+c_1064,Google Analytics
+c_1064,Content Marketing
+c_1064,Branding
+c_1065,Graphic Design
+c_1065,Adobe XD
+c_1065,UI/UX
+c_1065,Prototyping
+c_1066,PyTorch
+c_1067,Firewalls
+c_1067,Network Security
+c_1068,Adobe XD
+c_1068,Photoshop
+c_1068,UI/UX
+c_1068,Graphic Design
+c_1069,Terraform
+c_1069,Google Cloud
+c_1069,Docker
+c_1070,SEO
+c_1070,Branding
+c_1070,Copywriting
+c_1071,Ethical Hacking
+c_1071,Linux
+c_1071,Cryptography
+c_1072,DevOps
+c_1072,Microservices
+c_1073,Illustrator
+c_1073,Prototyping
+c_1073,Photoshop
+c_1074,NumPy
+c_1074,Data Visualization
+c_1075,Deep Learning
+c_1075,Computer Vision
+c_1075,Reinforcement Learning
+c_1076,Azure
+c_1076,Microservices
+c_1076,Terraform
+c_1076,AWS
+c_1077,Adobe XD
+c_1077,Prototyping
+c_1077,Illustrator
+c_1077,Figma
+c_1078,Google Analytics
+c_1078,Branding
+c_1079,Leadership
+c_1080,Branding
+c_1080,Content Marketing
+c_1081,TensorFlow
+c_1081,Artificial Intelligence
+c_1081,Deep Learning
+c_1082,Branding
+c_1082,Digital Marketing
+c_1082,Google Analytics
+c_1083,Copywriting
+c_1083,Content Marketing
+c_1083,Branding
+c_1083,Digital Marketing
+c_1084,Branding
+c_1084,Copywriting
+c_1084,Social Media
+c_1084,Content Marketing
+c_1085,Adobe XD
+c_1085,Figma
+c_1085,Illustrator
+c_1085,Prototyping
+c_1086,Photoshop
+c_1086,UI/UX
+c_1087,Docker
+c_1087,Terraform
+c_1088,Finance
+c_1088,Project Management
+c_1089,Graphic Design
+c_1090,Data Visualization
+c_1090,Statistics
+c_1090,Data Mining
+c_1090,Big Data
+c_1091,Strategy
+c_1091,Leadership
+c_1091,Entrepreneurship
+c_1092,Strategy
+c_1092,Management
+c_1092,Project Management
+c_1092,Communication
+c_1093,Management
+c_1093,Communication
+c_1094,Cyber Defense
+c_1094,Firewalls
+c_1094,Cryptography
+c_1094,Linux
+c_1095,Prototyping
+c_1096,Photoshop
+c_1096,UI/UX
+c_1097,CSS
+c_1097,JavaScript
+c_1097,Vue.js
+c_1098,DevOps
+c_1098,Kubernetes
+c_1098,Docker
+c_1098,Azure
+c_1099,Node.js
+c_1099,Vue.js
+c_1099,HTML
+c_1099,CSS
+c_1100,Leadership
+c_1100,Finance
+c_1100,Management
+c_1101,Strategy
+c_1101,Finance
+c_1101,Management
+c_1101,Communication
+c_1102,Python
+c_1102,Data Visualization
+c_1102,Pandas
+c_1102,NumPy
+c_1103,Google Analytics
+c_1104,Penetration Testing
+c_1104,Network Security
+c_1104,Ethical Hacking
+c_1105,Node.js
+c_1105,CSS
+c_1105,HTML
+c_1106,DevOps
+c_1106,Kubernetes
+c_1106,Microservices
+c_1107,Full Stack
+c_1107,React
+c_1107,Django
+c_1107,Node.js
+c_1108,Firewalls
+c_1108,Cyber Defense
+c_1108,Ethical Hacking
+c_1108,Penetration Testing
+c_1109,Docker
+c_1109,Azure
+c_1109,AWS
+c_1109,DevOps
+c_1110,Big Data
+c_1111,Python
+c_1112,Prototyping
+c_1113,Cryptography
+c_1113,Network Security
+c_1114,Linux
+c_1114,Penetration Testing
+c_1114,Cyber Defense
+c_1114,Ethical Hacking
+c_1115,Finance
+c_1115,Project Management
+c_1115,Strategy
+c_1115,Communication
+c_1116,TensorFlow
+c_1116,Computer Vision
+c_1116,Deep Learning
+c_1116,Scikit-Learn
+c_1117,Pandas
+c_1118,SEO
+c_1118,Content Marketing
+c_1118,Google Analytics
+c_1119,Figma
+c_1119,Photoshop
+c_1119,Adobe XD
+c_1120,PyTorch
+c_1120,Artificial Intelligence
+c_1120,Computer Vision
+c_1120,Python
+c_1121,Azure
+c_1121,Docker
+c_1121,Google Cloud
+c_1122,Photoshop
+c_1122,Adobe XD
+c_1122,Figma
+c_1123,Leadership
+c_1123,Strategy
+c_1123,Communication
+c_1123,Finance
+c_1124,Firewalls
+c_1124,Cyber Defense
+c_1125,Python
+c_1125,Data Mining
+c_1125,Big Data
+c_1125,NumPy
+c_1126,Graphic Design
+c_1126,Photoshop
+c_1126,UI/UX
+c_1126,Figma
+c_1127,TensorFlow
+c_1127,Artificial Intelligence
+c_1127,Reinforcement Learning
+c_1128,Vue.js
+c_1128,CSS
+c_1129,Azure
+c_1129,Docker
+c_1129,Terraform
+c_1129,Google Cloud
+c_1130,NumPy
+c_1130,Python
+c_1130,SQL
+c_1130,Data Visualization
+c_1131,Django
+c_1131,Vue.js
+c_1131,Full Stack
+c_1131,CSS
+c_1132,Data Visualization
+c_1132,Data Mining
+c_1133,Kubernetes
+c_1133,Docker
+c_1133,DevOps
+c_1133,Terraform
+c_1134,Management
+c_1134,Entrepreneurship
+c_1134,Communication
+c_1135,Full Stack
+c_1135,React
+c_1135,Django
+c_1136,Azure
+c_1136,Terraform
+c_1137,Terraform
+c_1137,Google Cloud
+c_1137,DevOps
+c_1138,SQL
+c_1138,Python
+c_1138,Data Mining
+c_1138,Pandas
+c_1139,Copywriting
+c_1139,Content Marketing
+c_1140,Project Management
+c_1141,React
+c_1141,Node.js
+c_1141,TypeScript
+c_1141,JavaScript
+c_1142,AWS
+c_1143,Graphic Design
+c_1144,PyTorch
+c_1144,Reinforcement Learning
+c_1144,Scikit-Learn
+c_1145,AWS
+c_1145,Terraform
+c_1145,Microservices
+c_1146,Prototyping
+c_1146,Photoshop
+c_1146,Illustrator
+c_1147,SQL
+c_1147,NumPy
+c_1148,Illustrator
+c_1148,Photoshop
+c_1148,Figma
+c_1148,UI/UX
+c_1149,Cryptography
+c_1149,Ethical Hacking
+c_1149,Firewalls
+c_1150,DevOps
+c_1150,Docker
+c_1150,Microservices
+c_1151,Microservices
+c_1151,Azure
+c_1151,DevOps
+c_1151,Google Cloud
+c_1152,UI/UX
+c_1152,Photoshop
+c_1152,Figma
+c_1153,Linux
+c_1153,Cryptography
+c_1153,Firewalls
+c_1153,Cyber Defense
+c_1154,Prototyping
+c_1155,Cyber Defense
+c_1156,Google Cloud
+c_1156,Docker
+c_1156,Azure
+c_1156,AWS
+c_1157,JavaScript
+c_1157,CSS
+c_1157,Node.js
+c_1157,Vue.js
+c_1158,PyTorch
+c_1159,Branding
+c_1159,Google Analytics
+c_1159,Digital Marketing
+c_1160,Photoshop
+c_1160,Figma
+c_1160,UI/UX
+c_1160,Illustrator
+c_1161,Cyber Defense
+c_1161,Firewalls
+c_1162,Full Stack
+c_1162,Django
+c_1162,Node.js
+c_1162,React
+c_1163,Kubernetes
+c_1163,AWS
+c_1164,AWS
+c_1164,DevOps
+c_1164,Terraform
+c_1164,Docker
+c_1165,Leadership
+c_1165,Finance
+c_1165,Entrepreneurship
+c_1166,Google Analytics
+c_1166,Content Marketing
+c_1166,Copywriting
+c_1166,Social Media
+c_1167,Photoshop
+c_1167,Graphic Design
+c_1167,Figma
+c_1167,Illustrator
+c_1168,React
+c_1168,HTML
+c_1168,Vue.js
+c_1168,CSS
+c_1169,Strategy
+c_1169,Communication
+c_1170,Full Stack
+c_1170,JavaScript
+c_1171,Artificial Intelligence
+c_1171,Python
+c_1172,Firewalls
+c_1172,Ethical Hacking
+c_1173,Data Mining
+c_1173,Pandas
+c_1173,NumPy
+c_1174,Illustrator
+c_1175,Illustrator
+c_1175,Prototyping
+c_1175,Adobe XD
+c_1175,Figma
+c_1176,Google Cloud
+c_1176,DevOps
+c_1177,TypeScript
+c_1178,Illustrator
+c_1179,Django
+c_1180,Cryptography
+c_1180,Cyber Defense
+c_1180,Firewalls
+c_1180,Penetration Testing
+c_1181,SQL
+c_1181,Pandas
+c_1181,Statistics
+c_1182,Linux
+c_1182,Penetration Testing
+c_1182,Ethical Hacking
+c_1183,Illustrator
+c_1183,Adobe XD
+c_1183,Prototyping
+c_1183,UI/UX
+c_1184,Copywriting
+c_1184,Content Marketing
+c_1184,Branding
+c_1185,UI/UX
+c_1185,Figma
+c_1185,Photoshop
+c_1185,Graphic Design
+c_1186,TensorFlow
+c_1186,PyTorch
+c_1187,Node.js
+c_1187,Vue.js
+c_1188,Management
+c_1189,Big Data
+c_1189,Pandas
+c_1189,Data Mining
+c_1190,Kubernetes
+c_1190,Azure
+c_1191,Data Visualization
+c_1191,SQL
+c_1192,Cyber Defense
+c_1192,Firewalls
+c_1192,Network Security
+c_1192,Ethical Hacking
+c_1193,Project Management
+c_1193,Management
+c_1193,Leadership
+c_1193,Strategy
+c_1194,Strategy
+c_1194,Communication
+c_1194,Project Management
+c_1194,Leadership
+c_1195,React
+c_1195,JavaScript
+c_1195,Vue.js
+c_1196,Artificial Intelligence
+c_1196,Scikit-Learn
+c_1196,Computer Vision
+c_1196,TensorFlow
+c_1197,Network Security
+c_1198,Branding
+c_1199,Pandas
+c_1199,SQL
+c_1199,NumPy
+c_1200,Social Media
+c_1200,Digital Marketing
+c_1200,Google Analytics
+c_1200,Branding
+c_1201,Data Visualization
+c_1202,Python
+c_1202,Data Mining
+c_1203,Illustrator
+c_1204,Communication
+c_1204,Strategy
+c_1205,Prototyping
+c_1205,Graphic Design
+c_1205,UI/UX
+c_1205,Photoshop
+c_1206,Linux
+c_1206,Network Security
+c_1206,Ethical Hacking
+c_1206,Penetration Testing
+c_1207,Computer Vision
+c_1207,Scikit-Learn
+c_1207,Python
+c_1208,Artificial Intelligence
+c_1208,TensorFlow
+c_1208,Scikit-Learn
+c_1208,Computer Vision
+c_1209,Deep Learning
+c_1210,Cyber Defense
+c_1211,Project Management
+c_1211,Entrepreneurship
+c_1212,Kubernetes
+c_1212,Microservices
+c_1212,Azure
+c_1213,Pandas
+c_1213,Python
+c_1213,Statistics
+c_1213,SQL
+c_1214,HTML
+c_1214,Django
+c_1215,Management
+c_1215,Communication
+c_1215,Leadership
+c_1216,Social Media
+c_1216,Copywriting
+c_1216,Digital Marketing
+c_1216,Google Analytics
+c_1217,Management
+c_1217,Communication
+c_1217,Project Management
+c_1218,Terraform
+c_1218,Kubernetes
+c_1218,Docker
+c_1219,Copywriting
+c_1219,Digital Marketing
+c_1219,Branding
+c_1220,Cyber Defense
+c_1220,Ethical Hacking
+c_1221,Terraform
+c_1221,Kubernetes
+c_1221,AWS
+c_1221,Docker
+c_1222,Graphic Design
+c_1223,Copywriting
+c_1223,Google Analytics
+c_1223,SEO
+c_1224,Python
+c_1224,NumPy
+c_1225,DevOps
+c_1226,NumPy
+c_1226,Python
+c_1227,Network Security
+c_1227,Linux
+c_1228,CSS
+c_1228,React
+c_1228,JavaScript
+c_1229,Firewalls
+c_1229,Network Security
+c_1229,Penetration Testing
+c_1230,Network Security
+c_1231,Artificial Intelligence
+c_1231,Deep Learning
+c_1231,Computer Vision
+c_1232,Pandas
+c_1232,Data Mining
+c_1233,Photoshop
+c_1234,Cryptography
+c_1235,Photoshop
+c_1235,Graphic Design
+c_1236,NLP
+c_1237,Adobe XD
+c_1238,CSS
+c_1238,JavaScript
+c_1238,Django
+c_1239,Google Analytics
+c_1239,Branding
+c_1239,SEO
+c_1239,Social Media
+c_1240,Leadership
+c_1240,Project Management
+c_1240,Finance
+c_1241,Deep Learning
+c_1241,Scikit-Learn
+c_1242,Firewalls
+c_1243,HTML
+c_1244,Digital Marketing
+c_1244,Copywriting
+c_1244,Social Media
+c_1244,Google Analytics
+c_1245,Reinforcement Learning
+c_1246,Copywriting
+c_1246,Branding
+c_1246,Content Marketing
+c_1246,Social Media
+c_1247,Data Mining
+c_1247,Statistics
+c_1248,DevOps
+c_1248,Azure
+c_1248,Kubernetes
+c_1249,UI/UX
+c_1250,Strategy
+c_1251,Ethical Hacking
+c_1251,Cryptography
+c_1251,Network Security
+c_1252,Adobe XD
+c_1252,Graphic Design
+c_1253,DevOps
+c_1253,AWS
+c_1253,Docker
+c_1253,Microservices
+c_1254,Branding
+c_1254,Copywriting
+c_1254,Digital Marketing
+c_1255,SEO
+c_1255,Content Marketing
+c_1255,Google Analytics
+c_1256,Big Data
+c_1256,Python
+c_1256,NumPy
+c_1257,Illustrator
+c_1257,Photoshop
+c_1257,Adobe XD
+c_1258,Finance
+c_1258,Project Management
+c_1259,Pandas
+c_1259,NumPy
+c_1260,Project Management
+c_1260,Strategy
+c_1260,Leadership
+c_1260,Communication
+c_1261,Branding
+c_1261,Digital Marketing
+c_1262,React
+c_1262,Full Stack
+c_1263,Adobe XD
+c_1263,Graphic Design
+c_1263,UI/UX
+c_1263,Prototyping
+c_1264,Copywriting
+c_1264,Content Marketing
+c_1264,Digital Marketing
+c_1265,Data Visualization
+c_1265,Pandas
+c_1265,Statistics
+c_1266,Entrepreneurship
+c_1266,Management
+c_1266,Strategy
+c_1267,Content Marketing
+c_1267,SEO
+c_1267,Social Media
+c_1267,Branding
+c_1268,Firewalls
+c_1268,Cyber Defense
+c_1269,Strategy
+c_1270,Penetration Testing
+c_1270,Ethical Hacking
+c_1270,Linux
+c_1270,Network Security
+c_1271,Firewalls
+c_1271,Network Security
+c_1271,Cyber Defense
+c_1272,Full Stack
+c_1272,Django
+c_1273,Python
+c_1273,PyTorch
+c_1273,Deep Learning
+c_1274,PyTorch
+c_1274,Artificial Intelligence
+c_1275,Big Data
+c_1276,Copywriting
+c_1277,Firewalls
+c_1277,Network Security
+c_1277,Cryptography
+c_1277,Linux
+c_1278,Vue.js
+c_1279,Microservices
+c_1279,Terraform
+c_1279,DevOps
+c_1279,Google Cloud
+c_1280,Prototyping
+c_1280,Photoshop
+c_1281,Illustrator
+c_1281,Adobe XD
+c_1281,Figma
+c_1282,Python
+c_1282,SQL
+c_1282,Data Visualization
+c_1283,JavaScript
+c_1284,Scikit-Learn
+c_1284,Deep Learning
+c_1284,PyTorch
+c_1285,Reinforcement Learning
+c_1285,PyTorch
+c_1286,Big Data
+c_1286,Python
+c_1286,NumPy
+c_1287,Social Media
+c_1287,Digital Marketing
+c_1287,SEO
+c_1288,Reinforcement Learning
+c_1288,NLP
+c_1288,Scikit-Learn
+c_1289,Figma
+c_1289,Prototyping
+c_1289,Graphic Design
+c_1289,Photoshop
+c_1290,SQL
+c_1290,Big Data
+c_1290,NumPy
+c_1290,Data Visualization
+c_1291,Google Analytics
+c_1291,Digital Marketing
+c_1292,Communication
+c_1292,Project Management
+c_1292,Finance
+c_1292,Entrepreneurship
+c_1293,Google Analytics
+c_1294,Network Security
+c_1294,Ethical Hacking
+c_1294,Firewalls
+c_1294,Cyber Defense
+c_1295,Pandas
+c_1295,Statistics
+c_1296,NLP
+c_1296,Computer Vision
+c_1296,Scikit-Learn
+c_1296,PyTorch
+c_1297,Strategy
+c_1298,Vue.js
+c_1298,JavaScript
+c_1298,TypeScript
+c_1299,Ethical Hacking
+c_1300,JavaScript
+c_1300,Full Stack
+c_1300,Vue.js
+c_1301,SEO
+c_1301,Content Marketing
+c_1301,Google Analytics
+c_1301,Branding
+c_1302,Azure
+c_1303,DevOps
+c_1304,TensorFlow
+c_1304,NLP
+c_1305,Data Visualization
+c_1305,SQL
+c_1305,NumPy
+c_1305,Python
+c_1306,SEO
+c_1307,Reinforcement Learning
+c_1307,Deep Learning
+c_1307,TensorFlow
+c_1307,PyTorch
+c_1308,Python
+c_1309,Django
+c_1309,HTML
+c_1309,Full Stack
+c_1310,Strategy
+c_1310,Leadership
+c_1310,Entrepreneurship
+c_1311,Communication
+c_1311,Finance
+c_1312,Django
+c_1312,CSS
+c_1312,HTML
+c_1312,Full Stack
+c_1313,Pandas
+c_1314,AWS
+c_1314,DevOps
+c_1315,Adobe XD
+c_1316,Data Mining
+c_1316,Statistics
+c_1316,Pandas
+c_1317,AWS
+c_1317,Microservices
+c_1317,Terraform
+c_1317,Kubernetes
+c_1318,Firewalls
+c_1318,Ethical Hacking
+c_1319,SQL
+c_1319,Statistics
+c_1320,NLP
+c_1320,Python
+c_1321,PyTorch
+c_1321,Scikit-Learn
+c_1322,Communication
+c_1322,Entrepreneurship
+c_1322,Strategy
+c_1322,Finance
+c_1323,Branding
+c_1323,SEO
+c_1323,Google Analytics
+c_1323,Social Media
+c_1324,Communication
+c_1324,Project Management
+c_1325,Finance
+c_1326,NLP
+c_1326,Deep Learning
+c_1326,Reinforcement Learning
+c_1326,PyTorch
+c_1327,Data Mining
+c_1327,NumPy
+c_1327,Python
+c_1327,Statistics
+c_1328,Python
+c_1328,Reinforcement Learning
+c_1328,NLP
+c_1328,Computer Vision
+c_1329,TypeScript
+c_1330,Linux
+c_1331,Figma
+c_1331,Adobe XD
+c_1331,Photoshop
+c_1331,Illustrator
+c_1332,Photoshop
+c_1332,Adobe XD
+c_1332,Graphic Design
+c_1332,Illustrator
+c_1333,Big Data
+c_1334,Terraform
+c_1335,Computer Vision
+c_1335,Deep Learning
+c_1335,PyTorch
+c_1336,Python
+c_1336,Scikit-Learn
+c_1337,Penetration Testing
+c_1337,Ethical Hacking
+c_1337,Network Security
+c_1338,Content Marketing
+c_1338,Social Media
+c_1338,SEO
+c_1338,Branding
+c_1339,Python
+c_1339,Data Visualization
+c_1339,Pandas
+c_1340,Ethical Hacking
+c_1340,Network Security
+c_1340,Firewalls
+c_1340,Linux
+c_1341,UI/UX
+c_1342,Big Data
+c_1342,Statistics
+c_1342,Pandas
+c_1343,Full Stack
+c_1344,Microservices
+c_1344,AWS
+c_1344,Terraform
+c_1344,Azure
+c_1345,Branding
+c_1345,Content Marketing
+c_1345,Google Analytics
+c_1345,Social Media
+c_1346,Finance
+c_1346,Management
+c_1346,Project Management
+c_1346,Strategy
+c_1347,Prototyping
+c_1348,Reinforcement Learning
+c_1349,Terraform
+c_1349,Kubernetes
+c_1349,Docker
+c_1349,AWS
+c_1350,Leadership
+c_1350,Strategy
+c_1350,Project Management
+c_1351,Communication
+c_1351,Entrepreneurship
+c_1351,Leadership
+c_1351,Project Management
+c_1352,Reinforcement Learning
+c_1352,TensorFlow
+c_1353,Figma
+c_1354,Prototyping
+c_1354,Illustrator
+c_1355,Big Data
+c_1356,TensorFlow
+c_1357,Penetration Testing
+c_1357,Ethical Hacking
+c_1357,Linux
+c_1358,Management
+c_1359,Linux
+c_1359,Ethical Hacking
+c_1359,Firewalls
+c_1360,CSS
+c_1361,Leadership
+c_1361,Entrepreneurship
+c_1362,HTML
+c_1362,Node.js
+c_1362,JavaScript
+c_1363,SQL
+c_1363,NumPy
+c_1363,Data Visualization
+c_1364,SQL
+c_1364,Pandas
+c_1364,Big Data
+c_1365,Linux
+c_1365,Cyber Defense
+c_1366,Docker
+c_1366,Google Cloud
+c_1366,Kubernetes
+c_1367,TensorFlow
+c_1367,Python
+c_1368,Docker
+c_1369,Content Marketing
+c_1370,Pandas
+c_1370,SQL
+c_1370,Data Visualization
+c_1371,Social Media
+c_1372,React
+c_1372,CSS
+c_1373,Leadership
+c_1373,Management
+c_1374,Computer Vision
+c_1374,Deep Learning
+c_1374,TensorFlow
+c_1375,Graphic Design
+c_1375,Prototyping
+c_1375,Illustrator
+c_1375,UI/UX
+c_1376,PyTorch
+c_1376,Artificial Intelligence
+c_1377,Finance
+c_1377,Entrepreneurship
+c_1378,Big Data
+c_1378,Pandas
+c_1378,Python
+c_1379,Penetration Testing
+c_1379,Ethical Hacking
+c_1379,Firewalls
+c_1380,Project Management
+c_1380,Entrepreneurship
+c_1381,Digital Marketing
+c_1381,Google Analytics
+c_1381,Branding
+c_1381,Copywriting
+c_1382,Ethical Hacking
+c_1382,Network Security
+c_1382,Firewalls
+c_1382,Cryptography
+c_1383,Node.js
+c_1384,Photoshop
+c_1384,Graphic Design
+c_1385,Data Mining
+c_1385,Data Visualization
+c_1385,Big Data
+c_1386,Adobe XD
+c_1387,Illustrator
+c_1388,Cryptography
+c_1388,Cyber Defense
+c_1388,Penetration Testing
+c_1389,Cyber Defense
+c_1389,Cryptography
+c_1389,Linux
+c_1390,TypeScript
+c_1390,JavaScript
+c_1390,Vue.js
+c_1390,Django
+c_1391,Full Stack
+c_1391,Vue.js
+c_1391,Node.js
+c_1391,JavaScript
+c_1392,Entrepreneurship
+c_1392,Finance
+c_1392,Leadership
+c_1392,Project Management
+c_1393,Pandas
+c_1393,Python
+c_1393,Statistics
+c_1393,Data Mining
+c_1394,Python
+c_1394,Pandas
+c_1394,Data Visualization
+c_1394,Big Data
+c_1395,Graphic Design
+c_1395,Figma
+c_1395,Illustrator
+c_1395,Photoshop
+c_1396,Vue.js
+c_1396,HTML
+c_1397,PyTorch
+c_1397,TensorFlow
+c_1398,Figma
+c_1398,Photoshop
+c_1399,Adobe XD
+c_1400,Pandas
+c_1400,Statistics
+c_1401,Terraform
+c_1401,Google Cloud
+c_1401,Microservices
+c_1402,Entrepreneurship
+c_1402,Leadership
+c_1403,Social Media
+c_1403,Google Analytics
+c_1403,Digital Marketing
+c_1403,Content Marketing
+c_1404,AWS
+c_1404,Microservices
+c_1405,Terraform
+c_1406,Leadership
+c_1406,Strategy
+c_1407,Communication
+c_1407,Leadership
+c_1407,Finance
+c_1408,Entrepreneurship
+c_1409,Entrepreneurship
+c_1409,Leadership
+c_1410,Photoshop
+c_1410,Graphic Design
+c_1410,UI/UX
+c_1411,Cyber Defense
+c_1411,Network Security
+c_1411,Linux
+c_1411,Cryptography
+c_1412,Illustrator
+c_1412,Prototyping
+c_1412,Adobe XD
+c_1413,Entrepreneurship
+c_1413,Strategy
+c_1414,Kubernetes
+c_1414,AWS
+c_1414,Azure
+c_1415,Deep Learning
+c_1415,NLP
+c_1416,Finance
+c_1416,Strategy
+c_1416,Leadership
+c_1417,Artificial Intelligence
+c_1417,Reinforcement Learning
+c_1417,Computer Vision
+c_1418,Node.js
+c_1418,CSS
+c_1419,Management
+c_1419,Communication
+c_1420,Cryptography
+c_1420,Firewalls
+c_1420,Linux
+c_1421,CSS
+c_1422,Microservices
+c_1422,DevOps
+c_1422,Azure
+c_1422,Google Cloud
+c_1423,Copywriting
+c_1423,Digital Marketing
+c_1423,SEO
+c_1424,Social Media
+c_1425,Reinforcement Learning
+c_1426,Content Marketing
+c_1426,Copywriting
+c_1426,Social Media
+c_1427,NLP
+c_1427,Computer Vision
+c_1428,Microservices
+c_1428,Terraform
+c_1428,Azure
+c_1429,CSS
+c_1429,HTML
+c_1429,React
+c_1429,Django
+c_1430,Pandas
+c_1430,Big Data
+c_1431,Big Data
+c_1431,Statistics
+c_1431,Pandas
+c_1432,Network Security
+c_1432,Ethical Hacking
+c_1432,Penetration Testing
+c_1433,Social Media
+c_1433,Copywriting
+c_1433,Digital Marketing
+c_1433,Google Analytics
+c_1434,Django
+c_1434,JavaScript
+c_1434,React
+c_1435,Google Analytics
+c_1435,Copywriting
+c_1435,Digital Marketing
+c_1436,Photoshop
+c_1436,Figma
+c_1436,Prototyping
+c_1436,Adobe XD
+c_1437,PyTorch
+c_1437,Computer Vision
+c_1437,TensorFlow
+c_1438,NumPy
+c_1439,HTML
+c_1439,React
+c_1439,TypeScript
+c_1439,Vue.js
+c_1440,Graphic Design
+c_1440,UI/UX
+c_1440,Illustrator
+c_1440,Adobe XD
+c_1441,UI/UX
+c_1441,Illustrator
+c_1441,Figma
+c_1441,Adobe XD
+c_1442,SQL
+c_1442,Data Mining
+c_1442,Python
+c_1442,Data Visualization
+c_1443,SEO
+c_1443,Branding
+c_1443,Google Analytics
+c_1443,Copywriting
+c_1444,Prototyping
+c_1444,UI/UX
+c_1445,Artificial Intelligence
+c_1446,Cyber Defense
+c_1446,Firewalls
+c_1446,Network Security
+c_1446,Ethical Hacking
+c_1447,Cryptography
+c_1447,Penetration Testing
+c_1447,Firewalls
+c_1447,Linux
+c_1448,React
+c_1448,CSS
+c_1448,Django
+c_1449,Linux
+c_1449,Ethical Hacking
+c_1450,Data Visualization
+c_1450,Pandas
+c_1450,Python
+c_1450,Data Mining
+c_1451,HTML
+c_1451,Vue.js
+c_1451,JavaScript
+c_1451,Django
+c_1452,JavaScript
+c_1452,Full Stack
+c_1452,Vue.js
+c_1453,TypeScript
+c_1454,Finance
+c_1454,Leadership
+c_1455,Entrepreneurship
+c_1455,Leadership
+c_1456,Computer Vision
+c_1456,Deep Learning
+c_1456,TensorFlow
+c_1457,PyTorch
+c_1457,Deep Learning
+c_1457,NLP
+c_1458,Strategy
+c_1459,UI/UX
+c_1459,Illustrator
+c_1459,Adobe XD
+c_1460,Copywriting
+c_1460,Content Marketing
+c_1460,Digital Marketing
+c_1460,Google Analytics
+c_1461,Network Security
+c_1461,Firewalls
+c_1461,Linux
+c_1462,Project Management
+c_1463,HTML
+c_1463,JavaScript
+c_1463,Full Stack
+c_1463,CSS
+c_1464,NumPy
+c_1465,Python
+c_1465,NumPy
+c_1465,Pandas
+c_1465,Statistics
+c_1466,TypeScript
+c_1466,Full Stack
+c_1466,Node.js
+c_1466,Django
+c_1467,Entrepreneurship
+c_1467,Management
+c_1467,Strategy
+c_1468,React
+c_1469,TypeScript
+c_1469,JavaScript
+c_1469,Vue.js
+c_1470,Artificial Intelligence
+c_1470,Reinforcement Learning
+c_1471,HTML
+c_1471,React
+c_1471,JavaScript
+c_1471,Django
+c_1472,Google Cloud
+c_1472,Terraform
+c_1472,DevOps
+c_1473,HTML
+c_1473,Node.js
+c_1473,Vue.js
+c_1474,Linux
+c_1475,Entrepreneurship
+c_1475,Communication
+c_1475,Strategy
+c_1475,Management
+c_1476,Entrepreneurship
+c_1477,SEO
+c_1477,Branding
+c_1477,Google Analytics
+c_1477,Digital Marketing
+c_1478,Copywriting
+c_1478,Social Media
+c_1478,Google Analytics
+c_1479,Branding
+c_1479,Digital Marketing
+c_1479,Copywriting
+c_1480,Python
+c_1480,SQL
+c_1480,Data Mining
+c_1481,Pandas
+c_1482,Strategy
+c_1483,Google Analytics
+c_1483,Content Marketing
+c_1483,Social Media
+c_1484,Vue.js
+c_1485,Copywriting
+c_1485,SEO
+c_1485,Digital Marketing
+c_1486,UI/UX
+c_1486,Prototyping
+c_1486,Figma
+c_1487,UI/UX
+c_1487,Adobe XD
+c_1488,Network Security
+c_1488,Firewalls
+c_1488,Cyber Defense
+c_1489,DevOps
+c_1489,Terraform
+c_1490,Digital Marketing
+c_1491,Scikit-Learn
+c_1492,Leadership
+c_1492,Strategy
+c_1492,Management
+c_1492,Finance
+c_1493,Pandas
+c_1493,Data Mining
+c_1494,Network Security
+c_1494,Firewalls
+c_1495,Photoshop
+c_1495,UI/UX
+c_1495,Figma
+c_1496,SQL
+c_1496,NumPy
+c_1496,Big Data
+c_1497,Pandas
+c_1498,Terraform
+c_1499,Graphic Design
+c_1499,Adobe XD
+c_1499,UI/UX
+c_1500,Illustrator
+c_1501,Google Cloud
+c_1501,Microservices
+c_1501,Azure
+c_1501,DevOps
+c_1502,Kubernetes
+c_1503,Illustrator
+c_1503,Photoshop
+c_1504,SQL
+c_1505,Python
+c_1505,Reinforcement Learning
+c_1505,TensorFlow
+c_1506,Microservices
+c_1507,Ethical Hacking
+c_1507,Firewalls
+c_1507,Linux
+c_1507,Cyber Defense
+c_1508,Social Media
+c_1509,Google Analytics
+c_1509,Copywriting
+c_1509,SEO
+c_1510,Kubernetes
+c_1510,Microservices
+c_1510,Terraform
+c_1510,AWS
+c_1511,Statistics
+c_1511,Pandas
+c_1511,Data Visualization
+c_1512,Communication
+c_1512,Strategy
+c_1512,Entrepreneurship
+c_1513,Copywriting
+c_1513,Content Marketing
+c_1513,Digital Marketing
+c_1513,SEO
+c_1514,Prototyping
+c_1514,Photoshop
+c_1515,Django
+c_1516,Adobe XD
+c_1516,Graphic Design
+c_1516,Photoshop
+c_1516,UI/UX
+c_1517,Prototyping
+c_1517,Illustrator
+c_1518,Docker
+c_1518,Azure
+c_1519,Python
+c_1519,SQL
+c_1520,Prototyping
+c_1521,Digital Marketing
+c_1521,Social Media
+c_1522,Graphic Design
+c_1522,Illustrator
+c_1522,Photoshop
+c_1523,Social Media
+c_1523,Google Analytics
+c_1523,Content Marketing
+c_1523,SEO
+c_1524,Big Data
+c_1524,Data Mining
+c_1524,SQL
+c_1524,NumPy
+c_1525,Python
+c_1525,Computer Vision
+c_1526,Finance
+c_1527,Firewalls
+c_1527,Cryptography
+c_1527,Ethical Hacking
+c_1527,Cyber Defense
+c_1528,SQL
+c_1528,Big Data
+c_1528,Pandas
+c_1529,SQL
+c_1529,Pandas
+c_1529,Data Mining
+c_1529,Python
+c_1530,Microservices
+c_1530,AWS
+c_1531,UI/UX
+c_1531,Prototyping
+c_1531,Graphic Design
+c_1531,Photoshop
+c_1532,Graphic Design
+c_1533,Communication
+c_1533,Entrepreneurship
+c_1533,Finance
+c_1533,Leadership
+c_1534,Terraform
+c_1534,AWS
+c_1534,Google Cloud
+c_1535,Ethical Hacking
+c_1535,Firewalls
+c_1535,Cryptography
+c_1535,Cyber Defense
+c_1536,Finance
+c_1536,Communication
+c_1536,Project Management
+c_1537,PyTorch
+c_1537,Reinforcement Learning
+c_1537,Artificial Intelligence
+c_1537,NLP
+c_1538,SEO
+c_1539,Big Data
+c_1539,NumPy
+c_1539,Pandas
+c_1539,Statistics
+c_1540,Figma
+c_1540,Photoshop
+c_1540,UI/UX
+c_1541,AWS
+c_1541,Google Cloud
+c_1541,Terraform
+c_1542,Python
+c_1542,Big Data
+c_1543,Social Media
+c_1544,Cryptography
+c_1544,Firewalls
+c_1545,Google Cloud
+c_1546,Artificial Intelligence
+c_1546,Scikit-Learn
+c_1546,Computer Vision
+c_1546,PyTorch
+c_1547,Branding
+c_1547,Google Analytics
+c_1548,Penetration Testing
+c_1549,UI/UX
+c_1549,Photoshop
